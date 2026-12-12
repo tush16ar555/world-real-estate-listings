@@ -6,7 +6,7 @@ A cleaned, analysis-ready version of about 147,000 property listings from **real
 
 ## Source and credit
 
-Derived from the Kaggle dataset **"World Real Estate Data (147k)"** (file `world_real_estate_data(147k).csv`), which was scraped from realting.com. Credit goes to its author. *[Add the link to the original dataset here, and use the same license.]* Listing and image URLs point to realting.com.
+Derived from the Kaggle dataset **"World Real Estate Data (147k)"** (file `world_real_estate_data(147k).csv`), which was scraped from realting.com. Credit goes to its author. Listing and image URLs point to realting.com.
 
 ## Files
 
@@ -52,4 +52,4 @@ Derived from the Kaggle dataset **"World Real Estate Data (147k)"** (file `world
 - **Accuracy:** R² of **0.877**. Median error is **19.8%**, against 32.2% for a country-median price-per-m² rule. Error ranges from 8% in Russia to 32% in Finland.
 - **Flags:** a listing is flagged when it asks at least 30% under its estimate and is at least 2 robust standard deviations below its country's typical gap. That gives 2,283 possible bargains and 272 likely data errors. Treat flags as leads to check, not confirmed deals.
 
-The companion notebook walks through all of this with charts.
+The companion notebook walks through all of this with charts. Source code and files: https://github.com/tush16ar555/world-real-estate-listings
