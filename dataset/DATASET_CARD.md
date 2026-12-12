@@ -6,7 +6,7 @@ A cleaned, analysis-ready version of about 147,000 property listings from **real
 
 ## Source and credit
 
-Derived from the Kaggle dataset **"World Real Estate Data (147k)"** (file `world_real_estate_data(147k).csv`), which was scraped from realting.com. Credit goes to its author. Listing and image URLs point to realting.com.
+Derived from the Kaggle dataset [**World's Real Estate Data (147k)**](https://www.kaggle.com/datasets/toriqulstu/worlds-real-estate-data147k) by toriqul (file `world_real_estate_data(147k).csv`, CC0: Public Domain), which was scraped from realting.com. Credit goes to its author. This derived dataset uses the same CC0 license. Listing and image URLs point to realting.com.
 
 ## Files
 
