@@ -1,0 +1,15 @@
+{
+ "id": "YOUR_KAGGLE_USERNAME/price-model-asking-prices-20-countries",
+ "title": "Price model: asking prices in 20 countries",
+ "code_file": "price-model-asking-prices-20-countries.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "YOUR_KAGGLE_USERNAME/world-real-estate-listings-cleaned"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

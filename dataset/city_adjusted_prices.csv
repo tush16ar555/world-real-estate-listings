@@ -1,0 +1,314 @@
+market,listings,adjusted_ppm2,country,market_level,raw_median_ppm2,median_price_usd,ci_low,ci_high,country_level_ppm2,discount_vs_country_pct,discount_ci_low_pct,discount_ci_high_pct,clear_value_market
+"Rakauski sielski Saviet, Belarus",58,370.0,Belarus,district,301.0,19400.0,332.0,426.0,994.0,-62.8,-66.6,-57.1,True
+"Nagykoroes, Hungary",51,821.0,Hungary,city,719.0,68155.0,735.0,923.0,2074.0,-60.4,-64.6,-55.5,True
+"Piatryskauski sielski Saviet, Belarus",60,426.0,Belarus,district,306.0,17950.0,353.0,491.0,994.0,-57.2,-64.5,-50.6,True
+"Slonim, Belarus",65,444.0,Belarus,city,361.0,23000.0,404.0,472.0,994.0,-55.3,-59.3,-52.5,True
+"Voronezh, Russia",78,1107.0,Russia,city,1119.0,54129.0,1046.0,1154.0,2417.0,-54.2,-56.8,-52.3,True
+"Doglu, Turkey",53,990.0,Turkey,city,1065.0,84780.0,917.0,1046.0,2158.0,-54.1,-57.5,-51.5,True
+"Ciftepinar, Turkey",71,1003.0,Turkey,city,1124.0,82607.0,961.0,1054.0,2158.0,-53.5,-55.5,-51.2,True
+"Krasnoye Selo, Russia",513,1173.0,Russia,city,1393.0,61293.0,1149.0,1188.0,2417.0,-51.5,-52.5,-50.8,True
+"Nagykanizsa, Hungary",167,1017.0,Hungary,city,1049.0,78420.0,963.0,1069.0,2074.0,-51.0,-53.6,-48.5,True
+"Gatchina, Russia",58,1192.0,Russia,city,1188.0,59736.0,1115.0,1277.0,2417.0,-50.7,-53.9,-47.2,True
+"Mersin, Turkey",401,1075.0,Turkey,city,1124.0,85000.0,1048.0,1091.0,2158.0,-50.2,-51.4,-49.4,True
+"Kordelio - Evosmos Municipality, Greece",55,1716.0,Greece,district,1494.0,133692.0,1597.0,1819.0,3443.0,-50.2,-53.6,-47.2,True
+"okres Karlovy Vary, Czech Republic",138,2182.0,Czech Republic,district,2359.0,142802.0,2079.0,2276.0,4337.0,-49.7,-52.1,-47.5,True
+"Nizhny Novgorod, Russia",249,1233.0,Russia,city,1231.0,64976.0,1189.0,1284.0,2417.0,-49.0,-50.8,-46.9,True
+"Erdemli, Turkey",372,1107.0,Turkey,city,1127.0,113041.0,1076.0,1138.0,2158.0,-48.7,-50.1,-47.2,True
+"Kavala Prefecture, Greece",106,1767.0,Greece,region,1434.0,159778.0,1636.0,1851.0,3443.0,-48.7,-52.5,-46.3,True
+"Szekszardi jaras, Hungary",77,1082.0,Hungary,district,1158.0,82669.0,987.0,1137.0,2074.0,-47.9,-52.4,-45.2,True
+"Elvanli, Turkey",249,1131.0,Turkey,city,1242.0,101628.0,1084.0,1182.0,2158.0,-47.6,-49.8,-45.2,True
+"Baranavichy, Belarus",109,526.0,Belarus,city,487.0,30500.0,499.0,564.0,994.0,-47.1,-49.8,-43.2,True
+"Mezitli, Turkey",136,1150.0,Turkey,city,1196.0,97447.0,1094.0,1210.0,2158.0,-46.7,-49.3,-43.9,True
+"Vsevolozhsk, Russia",579,1290.0,Russia,city,1516.0,62652.0,1270.0,1308.0,2417.0,-46.6,-47.5,-45.9,True
+"Kaliningrad, Russia",191,1316.0,Russia,city,1359.0,96416.0,1264.0,1377.0,2417.0,-45.6,-47.7,-43.0,True
+"Miskolci jaras, Hungary",74,1135.0,Hungary,district,1080.0,71291.0,1068.0,1284.0,2074.0,-45.3,-48.5,-38.1,True
+"Susanj, Montenegro",108,1513.0,Montenegro,city,1288.0,347817.0,1451.0,1645.0,2750.0,-45.0,-47.2,-40.2,True
+"Muchaviecki sielski Saviet, Belarus",109,550.0,Belarus,district,441.0,34000.0,477.0,611.0,994.0,-44.7,-52.0,-38.5,True
+"Zhabinka, Belarus",60,553.0,Belarus,city,467.0,27950.0,496.0,596.0,994.0,-44.3,-50.1,-40.0,True
+"Sutomore, Montenegro",181,1541.0,Montenegro,city,1262.0,184778.0,1480.0,1614.0,2750.0,-44.0,-46.2,-41.3,True
+"Sluck, Belarus",109,569.0,Belarus,city,508.0,27900.0,530.0,608.0,994.0,-42.7,-46.7,-38.8,True
+"Leptokarya, Greece",74,1977.0,Greece,city,1557.0,169408.0,1861.0,2241.0,3443.0,-42.6,-46.0,-34.9,True
+"Orsha, Belarus",243,589.0,Belarus,city,511.0,28000.0,576.0,622.0,994.0,-40.8,-42.0,-37.4,True
+"Tatabanyai jaras, Hungary",101,1240.0,Hungary,district,1308.0,85264.0,1180.0,1325.0,2074.0,-40.2,-43.1,-36.1,True
+"Zhodzina, Belarus",106,602.0,Belarus,city,591.0,34780.0,574.0,632.0,994.0,-39.4,-42.2,-36.4,True
+"Kobryn, Belarus",69,611.0,Belarus,city,530.0,28000.0,567.0,641.0,994.0,-38.5,-42.9,-35.5,True
+"Zalaegerszegi jaras, Hungary",165,1281.0,Hungary,district,1308.0,99808.0,1227.0,1342.0,2074.0,-38.3,-40.8,-35.3,True
+"Cegled, Hungary",121,1288.0,Hungary,city,1228.0,111214.0,1181.0,1370.0,2074.0,-37.9,-43.0,-33.9,True
+"Nyiregyhazi jaras, Hungary",373,1325.0,Hungary,district,1157.0,119710.0,1282.0,1362.0,2074.0,-36.1,-38.2,-34.3,True
+"Szombathelyi jaras, Hungary",132,1358.0,Hungary,district,1291.0,110344.0,1294.0,1397.0,2074.0,-34.5,-37.6,-32.7,True
+"Lida, Belarus",96,651.0,Belarus,city,566.0,33000.0,592.0,699.0,994.0,-34.5,-40.4,-29.7,True
+"Yesiloez, Turkey",218,1414.0,Turkey,city,1548.0,125540.0,1313.0,1502.0,2158.0,-34.4,-39.2,-30.4,True
+"Pecsi jaras, Hungary",535,1380.0,Hungary,district,1337.0,108363.0,1342.0,1423.0,2074.0,-33.5,-35.3,-31.4,True
+"Kunje, Montenegro",96,1871.0,Montenegro,city,1529.0,326078.0,1598.0,2092.0,2750.0,-32.0,-41.9,-23.9,True
+"Barysaw, Belarus",239,680.0,Belarus,city,608.0,35000.0,656.0,712.0,994.0,-31.6,-34.0,-28.3,True
+"Podgorica, Montenegro",242,1886.0,Montenegro,city,1621.0,178733.0,1776.0,2007.0,2750.0,-31.4,-35.4,-27.0,True
+"Hajdusamson, Hungary",54,1449.0,Hungary,city,1392.0,133885.0,1312.0,1567.0,2074.0,-30.2,-36.7,-24.4,True
+"Vítebsk, Belarus",71,700.0,Belarus,city,683.0,32000.0,646.0,733.0,994.0,-29.6,-35.0,-26.3,True
+"Payallar, Turkey",225,1534.0,Turkey,city,1777.0,130839.0,1466.0,1602.0,2158.0,-28.9,-32.0,-25.8,True
+"Esztergom, Hungary",96,1505.0,Hungary,city,1563.0,119244.0,1436.0,1597.0,2074.0,-27.4,-30.8,-23.0,True
+"Bar, Montenegro",602,2003.0,Montenegro,city,1919.0,236825.0,1949.0,2061.0,2750.0,-27.2,-29.1,-25.1,True
+"Dobra Voda, Montenegro",159,2012.0,Montenegro,city,1993.0,239124.0,1920.0,2106.0,2750.0,-26.8,-30.2,-23.4,True
+"Tapolca, Hungary",70,1517.0,Hungary,city,1401.0,113781.0,1420.0,1633.0,2074.0,-26.8,-31.5,-21.3,True
+"Kecskemeti jaras, Hungary",323,1520.0,Hungary,district,1221.0,128545.0,1466.0,1598.0,2074.0,-26.7,-29.3,-22.9,True
+"Hajduszoboszlo, Hungary",76,1520.0,Hungary,city,1535.0,134512.0,1399.0,1620.0,2074.0,-26.7,-32.5,-21.9,True
+"Ankara, Turkey",77,1580.0,Turkey,city,1555.0,213038.0,1428.0,1689.0,2158.0,-26.7,-33.8,-21.7,True
+"Murcia, Spain",64,2410.0,Spain,city,2779.0,379376.0,2158.0,2567.0,3282.0,-26.6,-34.3,-21.8,True
+"Terni, Italy",83,3148.0,Italy,city,4372.0,590197.0,2683.0,3999.0,4270.0,-26.3,-37.2,-6.3,False
+"Torrevieja, Spain",1158,2426.0,Spain,city,2252.0,190752.0,2373.0,2486.0,3282.0,-26.1,-27.7,-24.3,True
+"Mahilyow, Belarus",149,736.0,Belarus,city,688.0,41900.0,702.0,773.0,994.0,-26.0,-29.4,-22.2,True
+"Homel, Belarus",206,740.0,Belarus,city,629.0,35250.0,714.0,774.0,994.0,-25.5,-28.2,-22.1,True
+"Szegedi jaras, Hungary",268,1545.0,Hungary,district,1437.0,116944.0,1511.0,1567.0,2074.0,-25.5,-27.1,-24.5,True
+"Trikomo, Northern Cyprus",99,1362.0,Northern Cyprus,city,1413.0,88515.0,1276.0,1481.0,1817.0,-25.1,-29.8,-18.5,True
+"Valencian Community, Spain",146,2463.0,Spain,city,2435.0,240157.0,2328.0,2570.0,3282.0,-25.0,-29.1,-21.7,True
+"Aziaryckaslabadski sielski Saviet, Belarus",58,756.0,Belarus,district,570.0,67500.0,631.0,869.0,994.0,-23.9,-36.5,-12.6,False
+"Avsallar, Turkey",898,1652.0,Turkey,city,1856.0,132212.0,1614.0,1676.0,2158.0,-23.4,-25.2,-22.3,True
+"Tata, Hungary",53,1599.0,Hungary,city,1190.0,147716.0,1491.0,1683.0,2074.0,-22.9,-28.1,-18.9,True
+"Costa Blanca, Spain",546,2548.0,Spain,city,2341.0,240738.0,2481.0,2629.0,3282.0,-22.4,-24.4,-19.9,True
+"Klaipeda, Lithuania",81,2002.0,Lithuania,city,1965.0,119562.0,1835.0,2109.0,2578.0,-22.3,-28.8,-18.2,True
+"Monor, Hungary",63,1638.0,Hungary,city,1412.0,130891.0,1558.0,1716.0,2074.0,-21.0,-24.9,-17.3,True
+"Pattaya, Thailand",356,2221.0,Thailand,city,2543.0,88654.0,2153.0,2286.0,2793.0,-20.5,-22.9,-18.2,True
+"Formentera del Segura, Spain",92,2611.0,Spain,city,2760.0,319556.0,2448.0,2753.0,3282.0,-20.5,-25.4,-16.1,True
+"Quarteira, Portugal",139,4548.0,Portugal,city,4253.0,801607.0,4293.0,4924.0,5709.0,-20.3,-24.8,-13.7,False
+"Maladzyechna, Belarus",53,794.0,Belarus,city,707.0,39900.0,742.0,851.0,994.0,-20.1,-25.4,-14.4,False
+"Kalyvia Thorikou, Greece",50,2755.0,Greece,city,2506.0,403302.0,2597.0,3007.0,3443.0,-20.0,-24.6,-12.7,False
+"Gazipasa, Turkey",289,1730.0,Turkey,city,1962.0,138583.0,1666.0,1773.0,2158.0,-19.8,-22.8,-17.8,True
+"İskele District, Northern Cyprus",54,1465.0,Northern Cyprus,district,1293.0,100226.0,1308.0,1732.0,1817.0,-19.4,-28.0,-4.7,False
+"Lagos, Portugal",80,4604.0,Portugal,city,4475.0,610576.0,4165.0,4900.0,5709.0,-19.4,-27.0,-14.2,False
+"Triad, Greece",162,2793.0,Greece,city,2486.0,402163.0,2725.0,2870.0,3443.0,-18.9,-20.9,-16.7,True
+"Sopron, Hungary",118,1687.0,Hungary,city,1453.0,131623.0,1567.0,1813.0,2074.0,-18.6,-24.4,-12.6,False
+"District of Agios Nikolaos, Greece",50,2807.0,Greece,district,2615.0,407127.0,2316.0,3457.0,3443.0,-18.5,-32.7,0.4,False
+"Incekum, Turkey",110,1760.0,Turkey,city,1832.0,184067.0,1647.0,1855.0,2158.0,-18.4,-23.7,-14.0,False
+"Orihuela, Spain",296,2682.0,Spain,city,2549.0,303216.0,2576.0,2788.0,3282.0,-18.3,-21.5,-15.1,True
+"Guardamar del Segura, Spain",334,2693.0,Spain,city,2795.0,271750.0,2623.0,2798.0,3282.0,-18.0,-20.1,-14.7,False
+"Kallithea, Greece",116,2832.0,Greece,city,2341.0,304340.0,2675.0,3061.0,3443.0,-17.8,-22.3,-11.1,False
+"Uello, Hungary",64,1706.0,Hungary,city,1417.0,152991.0,1612.0,1844.0,2074.0,-17.7,-22.3,-11.1,False
+"Kaunas, Lithuania",288,2124.0,Lithuania,city,1775.0,141246.0,2040.0,2187.0,2578.0,-17.6,-20.9,-15.2,True
+"Central Macedonia, Greece",488,2842.0,Greece,city,2314.0,489118.0,2742.0,3008.0,3443.0,-17.5,-20.4,-12.7,False
+"Municipality of Thessaloniki, Greece",430,2849.0,Greece,district,2864.0,254450.0,2769.0,2963.0,3443.0,-17.3,-19.6,-13.9,False
+"Cabo Roig, Spain",55,2719.0,Spain,city,2664.0,317181.0,2424.0,3030.0,3282.0,-17.2,-26.2,-7.7,False
+"Los Alcazares, Spain",106,2727.0,Spain,city,3010.0,339444.0,2633.0,2841.0,3282.0,-16.9,-19.8,-13.4,False
+"Mediterranean Region, Turkey",68,1793.0,Turkey,region,1951.0,155132.0,1660.0,2114.0,2158.0,-16.9,-23.1,-2.0,False
+"San Miguel de Salinas, Spain",147,2732.0,Spain,city,2925.0,295044.0,2566.0,2969.0,3282.0,-16.8,-21.8,-9.5,False
+"Papiarnianski sielski Saviet, Belarus",51,831.0,Belarus,district,703.0,90000.0,729.0,997.0,994.0,-16.3,-26.7,0.4,False
+"Gyoemro, Hungary",100,1741.0,Hungary,city,1532.0,155272.0,1653.0,1859.0,2074.0,-16.0,-20.3,-10.4,False
+"okres Brno-mesto, Czech Republic",71,3647.0,Czech Republic,district,4475.0,156844.0,3467.0,3810.0,4337.0,-15.9,-20.1,-12.2,False
+"Gyori jaras, Hungary",273,1750.0,Hungary,district,1675.0,128328.0,1698.0,1809.0,2074.0,-15.6,-18.1,-12.8,False
+"Vac, Hungary",96,1754.0,Hungary,city,1796.0,153758.0,1628.0,1890.0,2074.0,-15.4,-21.5,-8.8,False
+"Okurcalar, Turkey",53,1828.0,Turkey,city,2001.0,153257.0,1676.0,1979.0,2158.0,-15.3,-22.3,-8.3,False
+"Hrodna, Belarus",343,843.0,Belarus,city,778.0,48700.0,807.0,873.0,994.0,-15.2,-18.8,-12.2,False
+"Konakli, Turkey",85,1833.0,Turkey,city,1884.0,217386.0,1692.0,2018.0,2158.0,-15.0,-21.6,-6.5,False
+"Alicante, Spain",280,2798.0,Spain,city,2711.0,327165.0,2687.0,2922.0,3282.0,-14.8,-18.1,-11.0,False
+"Elx Elche, Spain",81,2807.0,Spain,city,2878.0,336203.0,2664.0,3009.0,3282.0,-14.5,-18.8,-8.3,False
+"Los Balcones, Spain",261,2837.0,Spain,city,2814.0,275509.0,2684.0,2947.0,3282.0,-13.6,-18.2,-10.2,False
+"San Javier, Spain",127,2857.0,Spain,city,2877.0,284230.0,2699.0,3041.0,3282.0,-13.0,-17.8,-7.4,False
+"Bar Municipality, Montenegro",61,2396.0,Montenegro,district,1667.0,538029.0,2221.0,2654.0,2750.0,-12.9,-19.3,-3.5,False
+"Petrovac, Montenegro",168,2400.0,Montenegro,city,2364.0,178984.0,2300.0,2503.0,2750.0,-12.7,-16.4,-9.0,False
+"Beylikduezue, Turkey",129,1883.0,Turkey,city,1924.0,292384.0,1723.0,2019.0,2158.0,-12.7,-20.1,-6.4,False
+"Demirtas, Turkey",83,1886.0,Turkey,city,2069.0,133232.0,1785.0,1970.0,2158.0,-12.6,-17.3,-8.7,False
+"Pushkinskiy rayon, Russia",65,2115.0,Russia,district,2939.0,110049.0,1909.0,2309.0,2417.0,-12.5,-21.0,-4.5,False
+"Salihorsk, Belarus",58,869.0,Belarus,city,725.0,36800.0,845.0,896.0,994.0,-12.5,-15.0,-9.8,False
+"Turkey, Turkey",69,1891.0,Turkey,city,2002.0,177990.0,1695.0,2049.0,2158.0,-12.4,-21.4,-5.0,False
+"Abu Dhabi, UAE",56,4289.0,UAE,city,4827.0,385029.0,3910.0,4610.0,4872.0,-12.0,-19.7,-5.4,False
+"Montenegro, Montenegro",1872,2424.0,Montenegro,city,2234.0,282601.0,2373.0,2485.0,2750.0,-11.9,-13.7,-9.7,False
+"Veszpremi jaras, Hungary",61,1826.0,Hungary,district,1731.0,136594.0,1708.0,1957.0,2074.0,-11.9,-17.6,-5.6,False
+"Erd, Hungary",370,1832.0,Hungary,city,1557.0,171326.0,1768.0,1898.0,2074.0,-11.7,-14.8,-8.5,False
+"Urbanizacion Dona Pepa, Spain",80,2898.0,Spain,city,3338.0,380370.0,2655.0,3140.0,3282.0,-11.7,-19.1,-4.3,False
+"Fot, Hungary",91,1839.0,Hungary,city,1633.0,176163.0,1721.0,1925.0,2074.0,-11.3,-17.0,-7.2,False
+"Heviz, Hungary",123,1851.0,Hungary,city,1668.0,197342.0,1753.0,2016.0,2074.0,-10.8,-15.5,-2.8,False
+"West, Portugal",51,5102.0,Portugal,city,4584.0,676219.0,4778.0,5879.0,5709.0,-10.6,-16.3,3.0,False
+"La Zenia, Spain",139,2943.0,Spain,city,3257.0,302166.0,2730.0,3029.0,3282.0,-10.3,-16.8,-7.7,False
+"Szekesfehervari jaras, Hungary",226,1862.0,Hungary,district,1751.0,140846.0,1780.0,1942.0,2074.0,-10.2,-14.2,-6.4,False
+"Szigetszentmiklos, Hungary",204,1864.0,Hungary,city,1775.0,157554.0,1771.0,1982.0,2074.0,-10.1,-14.6,-4.4,False
+"Santa Pola, Spain",180,2959.0,Spain,city,2833.0,290690.0,2876.0,3037.0,3282.0,-9.9,-12.4,-7.5,False
+"Almoradi, Spain",159,2961.0,Spain,city,2866.0,387586.0,2838.0,3133.0,3282.0,-9.8,-13.5,-4.5,False
+"Rojales, Spain",292,2975.0,Spain,city,3050.0,403871.0,2888.0,3076.0,3282.0,-9.4,-12.0,-6.3,False
+"Antalya, Turkey",226,1958.0,Turkey,city,2050.0,202712.0,1891.0,2093.0,2158.0,-9.2,-12.4,-3.0,False
+"Cavernago, Italy",53,3881.0,Italy,city,3716.0,655775.0,3410.0,4363.0,4270.0,-9.1,-20.1,2.2,False
+"Georgia, Georgia",76,1044.0,Georgia,city,1200.0,54250.0,963.0,1100.0,1147.0,-8.9,-16.0,-4.1,False
+"Gyal, Hungary",56,1892.0,Hungary,city,1506.0,212163.0,1787.0,2050.0,2074.0,-8.8,-13.8,-1.2,False
+"San Pedro del Pinatar, Spain",165,2997.0,Spain,city,3238.0,311493.0,2885.0,3192.0,3282.0,-8.7,-12.1,-2.8,False
+"Pecel, Hungary",61,1899.0,Hungary,city,1575.0,186032.0,1757.0,2060.0,2074.0,-8.4,-15.3,-0.7,False
+"Verbania, Italy",111,3916.0,Italy,city,3886.0,1311550.0,3570.0,4319.0,4270.0,-8.3,-16.4,1.2,False
+"l Alfas del Pi, Spain",302,3014.0,Spain,city,3234.0,456230.0,2888.0,3108.0,3282.0,-8.2,-12.0,-5.3,False
+"Nea Fokea, Greece",56,3161.0,Greece,city,2764.0,327887.0,2725.0,3531.0,3443.0,-8.2,-20.9,2.5,False
+"Pilar de la Horadada, Spain",436,3014.0,Spain,city,2971.0,271623.0,2933.0,3077.0,3282.0,-8.2,-10.6,-6.2,False
+"Pusztavacs, Hungary",239,1907.0,Hungary,city,2006.0,142297.0,1816.0,1958.0,2074.0,-8.0,-12.4,-5.6,False
+"Kriopigi, Greece",76,3185.0,Greece,city,2357.0,297866.0,2911.0,3477.0,3443.0,-7.5,-15.5,1.0,False
+"Tuerkler, Turkey",67,1998.0,Turkey,city,2298.0,209207.0,1791.0,2131.0,2158.0,-7.4,-17.0,-1.2,False
+"Goedoello, Hungary",72,1925.0,Hungary,city,1634.0,158648.0,1829.0,2139.0,2074.0,-7.2,-11.8,3.2,False
+"Cascais, Portugal",54,5316.0,Portugal,city,4655.0,1590254.0,4562.0,6042.0,5709.0,-6.9,-20.1,5.8,False
+"Arona, Spain",102,3063.0,Spain,city,3170.0,199082.0,2826.0,3211.0,3282.0,-6.7,-13.9,-2.2,False
+"Vecses, Hungary",59,1935.0,Hungary,city,1551.0,179369.0,1841.0,2080.0,2074.0,-6.7,-11.2,0.3,False
+"Smolice, Poland",75,3361.0,Poland,city,3460.0,336612.0,3185.0,3609.0,3595.0,-6.5,-11.4,0.4,False
+"Ciudad de las Comunicaciones, Spain",55,3068.0,Spain,city,3231.0,302709.0,2734.0,3390.0,3282.0,-6.5,-16.7,3.3,False
+"Dunavarsany, Hungary",55,1941.0,Hungary,city,1744.0,199616.0,1729.0,2217.0,2074.0,-6.4,-16.6,6.9,False
+"Torre Pacheco, Spain",103,3093.0,Spain,city,3091.0,282920.0,2976.0,3321.0,3282.0,-5.8,-9.3,1.2,False
+"Toekoel, Hungary",71,1957.0,Hungary,city,1752.0,185072.0,1837.0,2076.0,2074.0,-5.6,-11.4,0.1,False
+"el Poble Nou de Benitatxell Benitachell, Spain",165,3104.0,Spain,city,3043.0,560013.0,2843.0,3348.0,3282.0,-5.4,-13.4,2.0,False
+"Alanya, Turkey",6078,2046.0,Turkey,city,2154.0,207223.0,2012.0,2070.0,2158.0,-5.2,-6.8,-4.0,False
+"Athens, Greece",736,3264.0,Greece,city,2807.0,293192.0,3156.0,3356.0,3443.0,-5.2,-8.3,-2.6,False
+"Keszthely, Hungary",77,1970.0,Hungary,city,1684.0,171350.0,1820.0,2112.0,2074.0,-5.0,-12.3,1.8,False
+"Ciplakli, Turkey",787,2056.0,Turkey,city,2176.0,208382.0,2008.0,2149.0,2158.0,-4.7,-6.9,-0.4,False
+"Mahmutlar, Turkey",1561,2057.0,Turkey,city,2238.0,185321.0,2014.0,2094.0,2158.0,-4.7,-6.7,-2.9,False
+"el Baix Segura La Vega Baja del Segura, Spain",189,3133.0,Spain,city,3006.0,344556.0,2955.0,3257.0,3282.0,-4.6,-10.0,-0.8,False
+"Bijela, Montenegro",83,2626.0,Montenegro,city,2440.0,211951.0,2410.0,2857.0,2750.0,-4.5,-12.4,3.9,False
+"Ratisevina-Suscepan-Trebesin, Montenegro",71,2629.0,Montenegro,city,2516.0,211951.0,2454.0,2912.0,2750.0,-4.4,-10.8,5.9,False
+"Nikiti, Greece",193,3292.0,Greece,city,2938.0,300564.0,3135.0,3515.0,3443.0,-4.4,-9.0,2.1,False
+"Biatorbagy, Hungary",61,1988.0,Hungary,city,1757.0,176473.0,1811.0,2223.0,2074.0,-4.1,-12.7,7.2,False
+"Brest, Belarus",1784,953.0,Belarus,city,870.0,51500.0,938.0,966.0,994.0,-4.1,-5.6,-2.7,False
+"Famagusta, Northern Cyprus",64,1744.0,Northern Cyprus,city,2110.0,171314.0,1568.0,1976.0,1817.0,-4.0,-13.7,8.7,False
+"Playa Flamenca I, Spain",101,3174.0,Spain,city,3473.0,303253.0,3027.0,3404.0,3282.0,-3.3,-7.8,3.7,False
+"Santa Maria Maior, Portugal",189,5531.0,Portugal,city,5564.0,675448.0,5276.0,5975.0,5709.0,-3.1,-7.6,4.7,False
+"Riga, Latvia",929,2943.0,Latvia,city,2908.0,338035.0,2877.0,3009.0,3035.0,-3.1,-5.2,-0.9,False
+"Ueberetsch-Unterland - Oltradige-Bassa Atesina, Italy",53,4148.0,Italy,city,3870.0,451075.0,3704.0,4621.0,4270.0,-2.9,-13.3,8.2,False
+"Tbilisi, Georgia",1031,1115.0,Georgia,city,1133.0,96000.0,1086.0,1136.0,1147.0,-2.7,-5.3,-0.9,False
+"poselenie Sosenskoe, Russia",6270,2353.0,Russia,city,2749.0,128328.0,2318.0,2379.0,2417.0,-2.7,-4.1,-1.6,False
+"Zagreb, Croatia",582,3433.0,Croatia,city,3190.0,310720.0,3345.0,3506.0,3520.0,-2.5,-5.0,-0.4,False
+"Municipality of Pylaia - Chortiatis, Greece",190,3359.0,Greece,district,2810.0,474110.0,3241.0,3549.0,3443.0,-2.5,-5.9,3.1,False
+"Akarca, Turkey",217,2111.0,Turkey,city,2065.0,209777.0,2018.0,2205.0,2158.0,-2.2,-6.5,2.2,False
+"Debreceni jaras, Hungary",863,2034.0,Hungary,district,1939.0,144669.0,1993.0,2080.0,2074.0,-1.9,-3.9,0.3,False
+"Siviri, Greece",73,3405.0,Greece,city,2842.0,306028.0,3148.0,3714.0,3443.0,-1.1,-8.6,7.9,False
+"Almansa, Spain",81,3267.0,Spain,city,3079.0,364610.0,3066.0,3491.0,3282.0,-0.5,-6.6,6.4,False
+"Herceg Novi, Montenegro",215,2745.0,Montenegro,city,2676.0,391294.0,2625.0,2921.0,2750.0,-0.2,-4.6,6.2,False
+"Tashkent, Uzbekistan",955,1298.0,Uzbekistan,city,1271.0,72774.0,1264.0,1324.0,1299.0,-0.1,-2.7,1.9,False
+"Kommunarka, Russia",2373,2415.0,Russia,city,2782.0,127295.0,2375.0,2444.0,2417.0,-0.1,-1.8,1.1,False
+"Helsinki sub-region, Finland",75,4230.0,Finland,region,4701.0,289123.0,3903.0,4507.0,4230.0,0.0,-7.7,6.6,False
+"Adlia, Georgia",80,1148.0,Georgia,city,1314.0,58122.0,1055.0,1233.0,1147.0,0.1,-8.0,7.6,False
+"Dubai, UAE",2240,4888.0,UAE,city,5476.0,531775.0,4774.0,5053.0,4872.0,0.3,-2.0,3.7,False
+"Mirzo Ulugbek district, Uzbekistan",331,1303.0,Uzbekistan,district,1341.0,91200.0,1273.0,1335.0,1299.0,0.3,-2.0,2.8,False
+"Warsaw, Poland",882,3615.0,Poland,city,3738.0,274316.0,3520.0,3694.0,3595.0,0.6,-2.1,2.8,False
+"Donji Orahovac, Montenegro",51,2778.0,Montenegro,city,3011.0,378899.0,2509.0,3070.0,2750.0,1.0,-8.8,11.6,False
+"Sanremo, Italy",106,4319.0,Italy,city,4155.0,530085.0,3988.0,4624.0,4270.0,1.1,-6.6,8.3,False
+"Paliouri, Greece",61,3482.0,Greece,city,2732.0,349747.0,2997.0,3864.0,3443.0,1.1,-13.0,12.2,False
+"Mil Palmeras, Spain",143,3326.0,Spain,city,3111.0,315100.0,3172.0,3592.0,3282.0,1.3,-3.4,9.4,False
+"Kalodziscanski sielski Saviet, Belarus",64,1009.0,Belarus,district,1264.0,78130.0,901.0,1156.0,994.0,1.6,-9.3,16.3,False
+"Gardony, Hungary",128,2112.0,Hungary,city,2354.0,153120.0,2010.0,2239.0,2074.0,1.8,-3.1,7.9,False
+"Yaylali, Turkey",408,2198.0,Turkey,city,2365.0,206516.0,2122.0,2277.0,2158.0,1.9,-1.6,5.6,False
+"Greece, Greece",789,3512.0,Greece,city,2964.0,543464.0,3428.0,3591.0,3443.0,2.0,-0.4,4.3,False
+"Batumi, Georgia",1582,1173.0,Georgia,city,1391.0,59435.0,1147.0,1202.0,1147.0,2.3,0.1,4.9,False
+"Agios Nikolaos, Greece",80,3524.0,Greece,city,2657.0,381480.0,3141.0,3945.0,3443.0,2.3,-8.8,14.6,False
+"Balatonlelle, Hungary",56,2136.0,Hungary,city,1883.0,160218.0,1883.0,2384.0,2074.0,3.0,-9.2,14.9,False
+"Dunaharaszti, Hungary",62,2139.0,Hungary,city,1954.0,208676.0,1995.0,2290.0,2074.0,3.1,-3.8,10.4,False
+"Sochi, Russia",461,2491.0,Russia,city,2559.0,146710.0,2392.0,2582.0,2417.0,3.1,-1.1,6.8,False
+"Kargicak, Turkey",538,2227.0,Turkey,city,2335.0,236459.0,2132.0,2294.0,2158.0,3.2,-1.2,6.3,False
+"Palaio Faliro, Greece",61,3570.0,Greece,city,3205.0,311493.0,3255.0,3878.0,3443.0,3.7,-5.5,12.6,False
+"Velje Duboko, Montenegro",82,2856.0,Montenegro,city,2943.0,266145.0,2596.0,3078.0,2750.0,3.8,-5.6,11.9,False
+"Kehidakustany, Hungary",97,2154.0,Hungary,city,2958.0,201365.0,1950.0,2340.0,2074.0,3.9,-6.0,12.8,False
+"Pushkin, Russia",73,2523.0,Russia,city,2968.0,109789.0,2477.0,2575.0,2417.0,4.4,2.4,6.5,False
+"el Campello, Spain",61,3438.0,Spain,city,3112.0,751796.0,3220.0,3799.0,3282.0,4.7,-1.9,15.7,False
+"Jurmala, Latvia",620,3180.0,Latvia,city,3075.0,408261.0,3109.0,3247.0,3035.0,4.8,2.4,7.0,False
+"Patong, Thailand",54,2935.0,Thailand,city,3167.0,196412.0,2694.0,3330.0,2793.0,5.1,-3.6,19.2,False
+"Sustas, Montenegro",53,2907.0,Montenegro,city,2877.0,254341.0,2546.0,3299.0,2750.0,5.7,-7.4,19.9,False
+"Lyubertsy, Russia",304,2562.0,Russia,city,2968.0,149138.0,2508.0,2608.0,2417.0,6.0,3.7,7.9,False
+"Manilva, Spain",51,3490.0,Spain,city,3856.0,358686.0,3145.0,3758.0,3282.0,6.3,-4.2,14.5,False
+"Goed, Hungary",80,2207.0,Hungary,city,2010.0,225281.0,2109.0,2390.0,2074.0,6.4,1.7,15.2,False
+"Becici, Montenegro",610,2928.0,Montenegro,city,2950.0,200158.0,2846.0,2986.0,2750.0,6.5,3.5,8.6,False
+"Phuket, Thailand",1089,2977.0,Thailand,city,3172.0,187000.0,2874.0,3042.0,2793.0,6.6,2.9,8.9,False
+"Costa del Maresme, Spain",67,3502.0,Spain,city,2654.0,981177.0,3178.0,3802.0,3282.0,6.7,-3.2,15.8,False
+"Denia, Spain",60,3512.0,Spain,city,3728.0,455423.0,3368.0,3687.0,3282.0,7.0,2.6,12.3,False
+"Karakocali, Turkey",1362,2308.0,Turkey,city,2416.0,219815.0,2275.0,2338.0,2158.0,7.0,5.4,8.4,False
+"Zelenika-Kuti, Montenegro",165,2948.0,Montenegro,city,2933.0,326078.0,2785.0,3182.0,2750.0,7.2,1.2,15.7,False
+"Cartagena, Spain",84,3530.0,Spain,city,3629.0,457661.0,3183.0,3938.0,3282.0,7.5,-3.0,20.0,False
+"Risan, Montenegro",55,2958.0,Montenegro,city,2604.0,325535.0,2766.0,3240.0,2750.0,7.6,0.6,17.8,False
+"Las Escalericas, Spain",98,3544.0,Spain,city,3746.0,466884.0,3213.0,3775.0,3282.0,8.0,-2.1,15.0,False
+"Finestrat, Spain",465,3544.0,Spain,city,3580.0,631240.0,3448.0,3677.0,3282.0,8.0,5.0,12.0,False
+"Leninsky District, Russia",427,2611.0,Russia,district,3041.0,154181.0,2564.0,2637.0,2417.0,8.0,6.1,9.1,False
+"Desenzano del Garda, Italy",150,4621.0,Italy,city,4565.0,713156.0,4267.0,4978.0,4270.0,8.2,-0.1,16.6,False
+"Yesilkoey, Turkey",135,2336.0,Turkey,city,2569.0,185865.0,2159.0,2457.0,2158.0,8.3,0.1,13.9,False
+"Velence, Hungary",63,2247.0,Hungary,city,2110.0,216726.0,2036.0,2415.0,2074.0,8.3,-1.8,16.4,False
+"Dehesa de Campoamor, Spain",348,3566.0,Spain,city,3638.0,689184.0,3395.0,3721.0,3282.0,8.6,3.4,13.4,False
+"South-Western Administrative Okrug, Russia",242,2640.0,Russia,district,2839.0,175079.0,2595.0,2685.0,2417.0,9.2,7.3,11.1,False
+"Miraverde, Spain",74,3589.0,Spain,city,3531.0,242928.0,3308.0,3866.0,3282.0,9.3,0.8,17.8,False
+"Veresegyhaz, Hungary",143,2272.0,Hungary,city,2155.0,244957.0,2170.0,2353.0,2074.0,9.6,4.6,13.5,False
+"Pefkochori, Greece",137,3822.0,Greece,city,3261.0,469972.0,3566.0,4121.0,3443.0,11.0,3.5,19.7,False
+"Budva, Montenegro",984,3060.0,Montenegro,city,3057.0,255428.0,2989.0,3132.0,2750.0,11.3,8.7,13.9,False
+"Provincia de Alacant/Alicante, Spain",122,3659.0,Spain,city,3469.0,451890.0,3532.0,3860.0,3282.0,11.5,7.6,17.6,False
+"Morinj, Montenegro",59,3071.0,Montenegro,city,2843.0,273000.0,2908.0,3278.0,2750.0,11.6,5.7,19.2,False
+"Saint Petersburg, Russia",527,2705.0,Russia,city,2562.0,188640.0,2627.0,2802.0,2417.0,11.9,8.7,15.9,False
+"Ban Kata, Thailand",84,3129.0,Thailand,city,3430.0,192847.0,2968.0,3311.0,2793.0,12.0,6.2,18.5,False
+"Budaoers, Hungary",100,2325.0,Hungary,city,1993.0,252086.0,2144.0,2486.0,2074.0,12.1,3.4,19.9,False
+"Vilnius, Lithuania",478,2895.0,Lithuania,city,2610.0,194560.0,2804.0,2952.0,2578.0,12.3,8.8,14.5,False
+"la Vila Joiosa Villajoyosa, Spain",221,3694.0,Spain,city,3790.0,418467.0,3540.0,3776.0,3282.0,12.5,7.9,15.1,False
+"Novodrozhzhino, Russia",50,2727.0,Russia,city,3028.0,189676.0,2692.0,2767.0,2417.0,12.8,11.3,14.4,False
+"Estepona, Spain",321,3704.0,Spain,city,3944.0,433684.0,3531.0,3897.0,3282.0,12.9,7.6,18.7,False
+"Macedonia - Thrace, Greece",287,3912.0,Greece,city,3227.0,543464.0,3678.0,4105.0,3443.0,13.6,6.8,19.2,False
+"Budakeszi, Hungary",54,2362.0,Hungary,city,2042.0,227847.0,2171.0,2714.0,2074.0,13.9,4.7,30.9,False
+"Castell-Platja d Aro, Spain",76,3743.0,Spain,city,3111.0,1110456.0,3362.0,4138.0,3282.0,14.0,2.4,26.1,False
+"Przno, Montenegro",76,3145.0,Montenegro,city,3277.0,246236.0,2986.0,3320.0,2750.0,14.3,8.5,20.7,False
+"Cserszegtomaj, Hungary",61,2410.0,Hungary,city,2262.0,296383.0,2150.0,2787.0,2074.0,16.2,3.6,34.4,False
+"Peloponnese, Greece",284,4003.0,Greece,city,3136.0,673895.0,3817.0,4213.0,3443.0,16.3,10.8,22.3,False
+"Prague, Czech Republic",698,5056.0,Czech Republic,city,5758.0,279351.0,4978.0,5142.0,4337.0,16.6,14.8,18.6,False
+"Szentendre, Hungary",138,2420.0,Hungary,city,2095.0,265125.0,2286.0,2530.0,2074.0,16.7,10.2,22.0,False
+"Costa Brava, Spain",343,3832.0,Spain,city,3241.0,673254.0,3587.0,4079.0,3282.0,16.7,9.3,24.3,False
+"Dunakeszi, Hungary",111,2421.0,Hungary,city,2154.0,223855.0,2299.0,2543.0,2074.0,16.7,10.8,22.6,False
+"Municipality of Athens, Greece",718,4019.0,Greece,district,3397.0,630418.0,3908.0,4142.0,3443.0,16.7,13.5,20.3,False
+"Gyenesdias, Hungary",75,2428.0,Hungary,city,2166.0,304271.0,2200.0,2667.0,2074.0,17.1,6.1,28.6,False
+"Odintsovo, Russia",79,2836.0,Russia,city,3333.0,151767.0,2741.0,2930.0,2417.0,17.3,13.4,21.2,False
+"Region of Crete, Greece",423,4041.0,Greece,region,3344.0,652157.0,3850.0,4263.0,3443.0,17.4,11.8,23.8,False
+"Polychrono, Greece",94,4046.0,Greece,city,3571.0,545267.0,3775.0,4348.0,3443.0,17.5,9.6,26.3,False
+"Dobrota, Montenegro",276,3258.0,Montenegro,city,3189.0,285972.0,3122.0,3335.0,2750.0,18.4,13.5,21.3,False
+"Veshki, Russia",478,2864.0,Russia,city,3231.0,169050.0,2830.0,2881.0,2417.0,18.5,17.1,19.2,False
+"Bordighera, Italy",52,5088.0,Italy,city,5510.0,672170.0,4442.0,5705.0,4270.0,19.2,4.0,33.6,False
+"Municipality of Piraeus, Greece",86,4137.0,Greece,district,3764.0,427825.0,3669.0,4710.0,3443.0,20.1,6.6,36.8,False
+"Kalodishchy, Belarus",73,1194.0,Belarus,city,987.0,190000.0,1103.0,1311.0,994.0,20.1,10.9,31.9,False
+"Yalci, Turkey",110,2594.0,Turkey,city,2510.0,241732.0,2418.0,2699.0,2158.0,20.3,12.1,25.1,False
+"Kotor, Montenegro",173,3311.0,Montenegro,city,3106.0,391294.0,3159.0,3580.0,2750.0,20.4,14.9,30.2,False
+"Calp, Spain",263,3973.0,Spain,city,3730.0,597810.0,3830.0,4095.0,3282.0,21.0,16.7,24.7,False
+"Municipality of Corfu, Greece",50,4184.0,Greece,district,3849.0,694708.0,3711.0,4527.0,3443.0,21.5,7.8,31.5,False
+"Siofok, Hungary",336,2522.0,Hungary,city,2397.0,198902.0,2436.0,2631.0,2074.0,21.6,17.4,26.9,False
+"Budapest, Hungary",6325,2531.0,Hungary,city,2351.0,172143.0,2503.0,2557.0,2074.0,22.1,20.7,23.3,False
+"Benidorm, Spain",337,4055.0,Spain,city,3715.0,486482.0,3928.0,4202.0,3282.0,23.6,19.7,28.0,False
+"Lisbon, Portugal",209,7105.0,Portugal,city,7172.0,850840.0,6873.0,7408.0,5709.0,24.5,20.4,29.8,False
+"Krasici, Montenegro",125,3438.0,Montenegro,city,2880.0,494856.0,3254.0,3606.0,2750.0,25.0,18.3,31.1,False
+"Alas, Greece",66,4321.0,Greece,city,3702.0,413033.0,4065.0,4705.0,3443.0,25.5,18.0,36.6,False
+"Moniga del Garda, Italy",84,5376.0,Italy,city,5077.0,1666761.0,4802.0,5725.0,4270.0,25.9,12.5,34.1,False
+"Spain, Spain",729,4138.0,Spain,city,3661.0,634766.0,4027.0,4253.0,3282.0,26.1,22.7,29.6,False
+"Benalmadena, Spain",58,4142.0,Spain,city,4601.0,511022.0,3841.0,4580.0,3282.0,26.2,17.0,39.5,False
+"Palanga, Lithuania",87,3273.0,Lithuania,city,3163.0,161952.0,3057.0,3473.0,2578.0,26.9,18.6,34.7,False
+"Altea, Spain",99,4177.0,Spain,city,3726.0,1413007.0,3829.0,4543.0,3282.0,27.3,16.7,38.4,False
+"Rafailovici, Montenegro",131,3510.0,Montenegro,city,3763.0,290128.0,3292.0,3661.0,2750.0,27.6,19.7,33.1,False
+"Koroeshegy, Hungary",65,2661.0,Hungary,city,2446.0,266630.0,2510.0,2877.0,2074.0,28.3,21.0,38.7,False
+"Grad Split, Croatia",58,4525.0,Croatia,city,4687.0,489118.0,4034.0,4957.0,3520.0,28.5,14.6,40.8,False
+"Sveti Stefan, Montenegro",55,3559.0,Montenegro,city,3579.0,358686.0,3238.0,4067.0,2750.0,29.4,17.7,47.9,False
+"Prcanj, Montenegro",161,3561.0,Montenegro,city,3153.0,651070.0,3336.0,3911.0,2750.0,29.5,21.3,42.2,False
+"Benissa, Spain",54,4267.0,Spain,city,4531.0,1141456.0,3821.0,4751.0,3282.0,30.0,16.4,44.7,False
+"Novopodrezkovo, Russia",177,3146.0,Russia,city,3519.0,169521.0,3080.0,3199.0,2417.0,30.1,27.4,32.3,False
+"Mijas, Spain",133,4275.0,Spain,city,4282.0,516291.0,4033.0,4477.0,3282.0,30.2,22.9,36.4,False
+"El Pinar de Campoverde, Spain",58,4291.0,Spain,city,4153.0,619006.0,3934.0,4783.0,3282.0,30.7,19.9,45.7,False
+"Moscow, Russia",1405,3182.0,Russia,city,3176.0,178520.0,3110.0,3239.0,2417.0,31.6,28.6,34.0,False
+"Zamardi, Hungary",55,2743.0,Hungary,city,2848.0,242390.0,2450.0,2961.0,2074.0,32.2,18.2,42.8,False
+"Kolašin Municipality, Montenegro",270,3650.0,Montenegro,district,3337.0,381912.0,3478.0,3984.0,2750.0,32.7,26.5,44.8,False
+"Minsk, Belarus",3425,1319.0,Belarus,city,1302.0,73789.0,1291.0,1342.0,994.0,32.8,29.9,35.0,False
+"Chaniotis, Greece",122,4581.0,Greece,city,3733.0,596724.0,4491.0,4914.0,3443.0,33.0,30.4,42.7,False
+"Helechosa de los Montes, Spain",201,4407.0,Spain,city,4191.0,733677.0,4140.0,4666.0,3282.0,34.3,26.1,42.2,False
+"South Aegean, Greece",68,4729.0,Greece,city,3871.0,733676.0,4156.0,5447.0,3443.0,37.3,20.7,58.2,False
+"Kopisca, Belarus",95,1366.0,Belarus,city,1457.0,90000.0,1315.0,1416.0,994.0,37.5,32.3,42.5,False
+"Konyaalti, Turkey",57,2997.0,Turkey,city,2963.0,267759.0,2695.0,3324.0,2158.0,38.9,24.9,54.0,False
+"Misericordia, Portugal",56,7970.0,Portugal,city,7779.0,736150.0,7466.0,8330.0,5709.0,39.6,30.8,45.9,False
+"Tivat, Montenegro",472,3873.0,Montenegro,city,3813.0,395934.0,3743.0,4021.0,2750.0,40.8,36.1,46.2,False
+"Borovlyany, Belarus",80,1404.0,Belarus,city,1363.0,121240.0,1308.0,1486.0,994.0,41.3,31.7,49.5,False
+"Girne (Kyrenia) District, Northern Cyprus",50,2611.0,Northern Cyprus,district,2784.0,231576.0,2449.0,2812.0,1817.0,43.7,34.8,54.7,False
+"Malaga, Spain",69,4904.0,Spain,city,5254.0,542377.0,4570.0,5446.0,3282.0,49.4,39.2,65.9,False
+"Balatonfuered, Hungary",94,3118.0,Hungary,city,2837.0,300450.0,2852.0,3342.0,2074.0,50.3,37.5,61.2,False
+"Benahavis, Spain",110,4997.0,Spain,city,4672.0,1762850.0,4713.0,5613.0,3282.0,52.2,43.6,71.0,False
+"Tatlisu, Northern Cyprus",58,2785.0,Northern Cyprus,city,3033.0,241629.0,2569.0,2973.0,1817.0,53.3,41.4,63.6,False
+"Municipality of Kassandra, Greece",74,5458.0,Greece,district,4661.0,706503.0,5001.0,6021.0,3443.0,58.5,45.2,74.8,False
+"Marmara Region, Turkey",1398,3510.0,Turkey,region,3573.0,456548.0,3404.0,3590.0,2158.0,62.7,57.8,66.4,False
+"Fuengirola, Spain",139,5339.0,Spain,city,5133.0,677253.0,5117.0,5704.0,3282.0,62.7,55.9,73.8,False
+"Municipality of Vari - Voula - Vouliagmeni, Greece",59,5617.0,Greece,district,4835.0,793458.0,5117.0,6232.0,3443.0,63.1,48.6,81.0,False
+"Istanbul, Turkey",755,3603.0,Turkey,city,3567.0,501169.0,3487.0,3762.0,2158.0,67.0,61.6,74.4,False
+"Barcelona, Spain",183,5709.0,Spain,city,5604.0,762914.0,5423.0,5920.0,3282.0,73.9,65.2,80.3,False
+"North-Western Administrative Okrug, Russia",115,4220.0,Russia,district,4395.0,277712.0,4116.0,4300.0,2417.0,74.6,70.3,77.9,False
+"Budva Municipality, Montenegro",133,4909.0,Montenegro,district,4476.0,646722.0,4573.0,5134.0,2750.0,78.5,66.2,86.7,False
+"Marbella, Spain",178,5897.0,Spain,city,5806.0,1736368.0,5618.0,6243.0,3282.0,79.7,71.2,90.2,False
+"Area metropolitana de Madrid y Corredor del Henares, Spain",50,6157.0,Spain,city,5864.0,638027.0,5800.0,6645.0,3282.0,87.6,76.7,102.5,False
+"Bahcelievler Mahallesi, Turkey",786,4113.0,Turkey,district,3689.0,543464.0,3993.0,4259.0,2158.0,90.7,85.1,97.4,False
+"Boreti, Montenegro",92,5329.0,Montenegro,city,5433.0,885846.0,4910.0,5848.0,2750.0,93.8,78.5,112.6,False
+"Central Federal District, Russia",228,4788.0,Russia,region,4731.0,330836.0,4604.0,5001.0,2417.0,98.1,90.5,106.9,False
+"Radovici, Montenegro",83,5802.0,Montenegro,city,6653.0,626614.0,5221.0,6245.0,2750.0,111.0,89.8,127.1,False
+"Ueskuedar, Turkey",57,4784.0,Turkey,city,4516.0,874977.0,4382.0,5273.0,2158.0,121.7,103.1,144.4,False
+"Konkovo District, Russia",155,6059.0,Russia,district,6464.0,497159.0,5932.0,6149.0,2417.0,150.6,145.4,154.3,False
+"Bodrum, Turkey",69,5584.0,Turkey,city,5532.0,1032582.0,5047.0,5891.0,2158.0,158.8,133.9,173.1,False
+"North-Eastern Administrative Okrug, Russia",56,6603.0,Russia,district,7340.0,492131.0,6404.0,6723.0,2417.0,173.1,164.9,178.1,False
+"Dagbelen, Turkey",70,6503.0,Turkey,city,7026.0,1682648.0,6073.0,7064.0,2158.0,201.4,181.5,227.4,False
+"Northern Administrative Okrug, Russia",181,7378.0,Russia,district,8163.0,557609.0,7244.0,7485.0,2417.0,205.2,199.7,209.6,False

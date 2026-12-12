@@ -1,0 +1,102 @@
+{
+ "model_version": 2,
+ "overall": {
+  "listings": 125376,
+  "validation": "5-fold, developments kept together",
+  "r2_log_price": 0.877,
+  "median_abs_pct_error": 19.8,
+  "share_within_20pct": 50.4,
+  "random_split": {
+   "r2_log_price": 0.882,
+   "median_abs_pct_error": 18.5,
+   "share_within_20pct": 52.6
+  },
+  "baseline_median_abs_pct_error": 32.2
+ },
+ "flagged_total": 2555,
+ "possible_bargains": 2283,
+ "likely_data_errors": 272,
+ "flag_rule": "asking price at least 2 robust SDs below the country's typical gap, at least 30% under the estimate, and at least 2 detail fields given",
+ "flagged_by_country": {
+  "Russia": {
+   "flagged": 895,
+   "share_pct": 5.4
+  },
+  "Lithuania": {
+   "flagged": 110,
+   "share_pct": 4.6
+  },
+  "Uzbekistan": {
+   "flagged": 51,
+   "share_pct": 3.9
+  },
+  "Northern Cyprus": {
+   "flagged": 16,
+   "share_pct": 2.7
+  },
+  "Thailand": {
+   "flagged": 42,
+   "share_pct": 2.5
+  },
+  "Georgia": {
+   "flagged": 66,
+   "share_pct": 2.3
+  },
+  "Czech Republic": {
+   "flagged": 29,
+   "share_pct": 2.2
+  },
+  "UAE": {
+   "flagged": 45,
+   "share_pct": 1.9
+  },
+  "Turkey": {
+   "flagged": 328,
+   "share_pct": 1.6
+  },
+  "Poland": {
+   "flagged": 18,
+   "share_pct": 1.6
+  },
+  "Croatia": {
+   "flagged": 24,
+   "share_pct": 1.4
+  },
+  "Belarus": {
+   "flagged": 165,
+   "share_pct": 1.4
+  },
+  "Latvia": {
+   "flagged": 29,
+   "share_pct": 1.4
+  },
+  "Spain": {
+   "flagged": 143,
+   "share_pct": 1.1
+  },
+  "Greece": {
+   "flagged": 96,
+   "share_pct": 0.9
+  },
+  "Hungary": {
+   "flagged": 168,
+   "share_pct": 0.8
+  },
+  "Portugal": {
+   "flagged": 14,
+   "share_pct": 0.8
+  },
+  "Montenegro": {
+   "flagged": 37,
+   "share_pct": 0.4
+  },
+  "Italy": {
+   "flagged": 6,
+   "share_pct": 0.2
+  },
+  "Finland": {
+   "flagged": 1,
+   "share_pct": 0.1
+  }
+ }
+}
