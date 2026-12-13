@@ -1,0 +1,314 @@
+city,country,market_level,listings,adjusted_ppm2,raw_median_ppm2,median_price_usd,country_level_ppm2,discount_vs_country_pct,discount_ci_low_pct,discount_ci_high_pct,clear_value_market,lat,lon,geo_match
+Rakauski sielski Saviet,Belarus,district,58,370.0,301.0,19400.0,994.0,-62.8,-66.6,-57.1,yes,53.9,27.567,area
+Nagykoroes,Hungary,city,51,821.0,719.0,68155.0,2074.0,-60.4,-64.6,-55.5,yes,47.034,19.779,city
+Piatryskauski sielski Saviet,Belarus,district,60,426.0,306.0,17950.0,994.0,-57.2,-64.5,-50.6,yes,53.9,27.567,area
+Slonim,Belarus,city,65,444.0,361.0,23000.0,994.0,-55.3,-59.3,-52.5,yes,53.088,25.317,city
+Voronezh,Russia,city,78,1107.0,1119.0,54129.0,2417.0,-54.2,-56.8,-52.3,yes,51.668,39.192,city
+Doglu,Turkey,city,53,990.0,1065.0,84780.0,2158.0,-54.1,-57.5,-51.5,yes,36.812,34.639,nearby
+Ciftepinar,Turkey,city,71,1003.0,1124.0,82607.0,2158.0,-53.5,-55.5,-51.2,yes,36.605,34.308,nearby
+Krasnoye Selo,Russia,city,513,1173.0,1393.0,61293.0,2417.0,-51.5,-52.5,-50.8,yes,59.738,30.089,city
+Nagykanizsa,Hungary,city,167,1017.0,1049.0,78420.0,2074.0,-51.0,-53.6,-48.5,yes,46.453,16.991,city
+Gatchina,Russia,city,58,1192.0,1188.0,59736.0,2417.0,-50.7,-53.9,-47.2,yes,59.576,30.128,city
+Mersin,Turkey,city,401,1075.0,1124.0,85000.0,2158.0,-50.2,-51.4,-49.4,yes,36.812,34.639,city
+Kordelio - Evosmos Municipality,Greece,district,55,1716.0,1494.0,133692.0,3443.0,-50.2,-53.6,-47.2,yes,40.656,22.895,nearby
+okres Karlovy Vary,Czech Republic,district,138,2182.0,2359.0,142802.0,4337.0,-49.7,-52.1,-47.5,yes,50.245,12.916,area
+Nizhny Novgorod,Russia,city,249,1233.0,1231.0,64976.0,2417.0,-49.0,-50.8,-46.9,yes,56.33,44.0,manual
+Erdemli,Turkey,city,372,1107.0,1127.0,113041.0,2158.0,-48.7,-50.1,-47.2,yes,36.605,34.308,city
+Kavala Prefecture,Greece,region,106,1767.0,1434.0,159778.0,3443.0,-48.7,-52.5,-46.3,yes,,,none
+Szekszardi jaras,Hungary,district,77,1082.0,1158.0,82669.0,2074.0,-47.9,-52.4,-45.2,yes,46.347,18.712,city
+Elvanli,Turkey,city,249,1131.0,1242.0,101628.0,2158.0,-47.6,-49.8,-45.2,yes,36.704,34.374,city
+Baranavichy,Belarus,city,109,526.0,487.0,30500.0,994.0,-47.1,-49.8,-43.2,yes,53.13,26.01,manual
+Mezitli,Turkey,city,136,1150.0,1196.0,97447.0,2158.0,-46.7,-49.3,-43.9,yes,36.745,34.523,city
+Vsevolozhsk,Russia,city,579,1290.0,1516.0,62652.0,2417.0,-46.6,-47.5,-45.9,yes,60.015,30.673,city
+Kaliningrad,Russia,city,191,1316.0,1359.0,96416.0,2417.0,-45.6,-47.7,-43.0,yes,54.706,20.511,city
+Miskolci jaras,Hungary,district,74,1135.0,1080.0,71291.0,2074.0,-45.3,-48.5,-38.1,yes,48.103,20.778,city
+Susanj,Montenegro,city,108,1513.0,1288.0,347817.0,2750.0,-45.0,-47.2,-40.2,yes,42.116,19.088,city
+Muchaviecki sielski Saviet,Belarus,district,109,550.0,441.0,34000.0,994.0,-44.7,-52.0,-38.5,yes,52.109,23.717,area
+Zhabinka,Belarus,city,60,553.0,467.0,27950.0,994.0,-44.3,-50.1,-40.0,yes,52.199,24.011,city
+Sutomore,Montenegro,city,181,1541.0,1262.0,184778.0,2750.0,-44.0,-46.2,-41.3,yes,42.143,19.047,city
+Sluck,Belarus,city,109,569.0,508.0,27900.0,994.0,-42.7,-46.7,-38.8,yes,53.02,27.55,manual
+Leptokarya,Greece,city,74,1977.0,1557.0,169408.0,3443.0,-42.6,-46.0,-34.9,yes,40.06,22.561,city
+Orsha,Belarus,city,243,589.0,511.0,28000.0,994.0,-40.8,-42.0,-37.4,yes,54.514,30.404,city
+Tatabanyai jaras,Hungary,district,101,1240.0,1308.0,85264.0,2074.0,-40.2,-43.1,-36.1,yes,47.592,18.381,city
+Zhodzina,Belarus,city,106,602.0,591.0,34780.0,994.0,-39.4,-42.2,-36.4,yes,54.1,28.33,manual
+Kobryn,Belarus,city,69,611.0,530.0,28000.0,994.0,-38.5,-42.9,-35.5,yes,52.212,24.356,city
+Zalaegerszegi jaras,Hungary,district,165,1281.0,1308.0,99808.0,2074.0,-38.3,-40.8,-35.3,yes,46.837,16.844,city
+Cegled,Hungary,city,121,1288.0,1228.0,111214.0,2074.0,-37.9,-43.0,-33.9,yes,47.173,19.8,city
+Nyiregyhazi jaras,Hungary,district,373,1325.0,1157.0,119710.0,2074.0,-36.1,-38.2,-34.3,yes,48.05,21.717,area
+Szombathelyi jaras,Hungary,district,132,1358.0,1291.0,110344.0,2074.0,-34.5,-37.6,-32.7,yes,47.231,16.622,city
+Lida,Belarus,city,96,651.0,566.0,33000.0,994.0,-34.5,-40.4,-29.7,yes,53.883,25.3,city
+Yesiloez,Turkey,city,218,1414.0,1548.0,125540.0,2158.0,-34.4,-39.2,-30.4,yes,36.389,32.211,city
+Pecsi jaras,Hungary,district,535,1380.0,1337.0,108363.0,2074.0,-33.5,-35.3,-31.4,yes,46.076,18.228,city
+Kunje,Montenegro,city,96,1871.0,1529.0,326078.0,2750.0,-32.0,-41.9,-23.9,yes,42.094,19.098,nearby
+Barysaw,Belarus,city,239,680.0,608.0,35000.0,994.0,-31.6,-34.0,-28.3,yes,54.228,28.505,city
+Podgorica,Montenegro,city,242,1886.0,1621.0,178733.0,2750.0,-31.4,-35.4,-27.0,yes,42.441,19.263,city
+Hajdusamson,Hungary,city,54,1449.0,1392.0,133885.0,2074.0,-30.2,-36.7,-24.4,yes,47.6,21.767,city
+Vítebsk,Belarus,city,71,700.0,683.0,32000.0,994.0,-29.6,-35.0,-26.3,yes,55.19,30.2,manual
+Payallar,Turkey,city,225,1534.0,1777.0,130839.0,2158.0,-28.9,-32.0,-25.8,yes,36.602,31.851,city
+Esztergom,Hungary,city,96,1505.0,1563.0,119244.0,2074.0,-27.4,-30.8,-23.0,yes,47.793,18.741,city
+Bar,Montenegro,city,602,2003.0,1919.0,236825.0,2750.0,-27.2,-29.1,-25.1,yes,42.094,19.098,city
+Dobra Voda,Montenegro,city,159,2012.0,1993.0,239124.0,2750.0,-26.8,-30.2,-23.4,yes,42.094,19.098,nearby
+Tapolca,Hungary,city,70,1517.0,1401.0,113781.0,2074.0,-26.8,-31.5,-21.3,yes,46.882,17.441,city
+Kecskemeti jaras,Hungary,district,323,1520.0,1221.0,128545.0,2074.0,-26.7,-29.3,-22.9,yes,46.906,19.691,city
+Hajduszoboszlo,Hungary,city,76,1520.0,1535.0,134512.0,2074.0,-26.7,-32.5,-21.9,yes,47.45,21.4,city
+Ankara,Turkey,city,77,1580.0,1555.0,213038.0,2158.0,-26.7,-33.8,-21.7,yes,39.92,32.854,city
+Murcia,Spain,city,64,2410.0,2779.0,379376.0,3282.0,-26.6,-34.3,-21.8,yes,37.987,-1.13,city
+Terni,Italy,city,83,3148.0,4372.0,590197.0,4270.0,-26.3,-37.2,-6.3,no,42.563,12.643,city
+Torrevieja,Spain,city,1158,2426.0,2252.0,190752.0,3282.0,-26.1,-27.7,-24.3,yes,37.979,-0.682,city
+Mahilyow,Belarus,city,149,736.0,688.0,41900.0,994.0,-26.0,-29.4,-22.2,yes,53.9,30.34,manual
+Homel,Belarus,city,206,740.0,629.0,35250.0,994.0,-25.5,-28.2,-22.1,yes,52.44,30.98,manual
+Szegedi jaras,Hungary,district,268,1545.0,1437.0,116944.0,2074.0,-25.5,-27.1,-24.5,yes,46.253,20.148,city
+Trikomo,Northern Cyprus,city,99,1362.0,1413.0,88515.0,1817.0,-25.1,-29.8,-18.5,yes,35.286,33.892,city
+Valencian Community,Spain,city,146,2463.0,2435.0,240157.0,3282.0,-25.0,-29.1,-21.7,yes,,,none
+Aziaryckaslabadski sielski Saviet,Belarus,district,58,756.0,570.0,67500.0,994.0,-23.9,-36.5,-12.6,no,53.9,27.567,area
+Avsallar,Turkey,city,898,1652.0,1856.0,132212.0,2158.0,-23.4,-25.2,-22.3,yes,36.624,31.769,city
+Tata,Hungary,city,53,1599.0,1190.0,147716.0,2074.0,-22.9,-28.1,-18.9,yes,47.653,18.318,city
+Costa Blanca,Spain,city,546,2548.0,2341.0,240738.0,3282.0,-22.4,-24.4,-19.9,yes,,,none
+Klaipeda,Lithuania,city,81,2002.0,1965.0,119562.0,2578.0,-22.3,-28.8,-18.2,yes,55.707,21.139,city
+Monor,Hungary,city,63,1638.0,1412.0,130891.0,2074.0,-21.0,-24.9,-17.3,yes,47.351,19.447,city
+Pattaya,Thailand,city,356,2221.0,2543.0,88654.0,2793.0,-20.5,-22.9,-18.2,yes,12.933,100.883,city
+Formentera del Segura,Spain,city,92,2611.0,2760.0,319556.0,3282.0,-20.5,-25.4,-16.1,yes,38.085,-0.746,fuzzy
+Quarteira,Portugal,city,139,4548.0,4253.0,801607.0,5709.0,-20.3,-24.8,-13.7,no,37.069,-8.101,city
+Maladzyechna,Belarus,city,53,794.0,707.0,39900.0,994.0,-20.1,-25.4,-14.4,no,54.31,26.85,manual
+Kalyvia Thorikou,Greece,city,50,2755.0,2506.0,403302.0,3443.0,-20.0,-24.6,-12.7,no,37.839,23.925,city
+Gazipasa,Turkey,city,289,1730.0,1962.0,138583.0,2158.0,-19.8,-22.8,-17.8,yes,36.269,32.318,city
+İskele District,Northern Cyprus,district,54,1465.0,1293.0,100226.0,1817.0,-19.4,-28.0,-4.7,no,35.287,33.892,manual
+Lagos,Portugal,city,80,4604.0,4475.0,610576.0,5709.0,-19.4,-27.0,-14.2,no,37.102,-8.674,city
+Triad,Greece,city,162,2793.0,2486.0,402163.0,3443.0,-18.9,-20.9,-16.7,yes,40.641,22.935,nearby
+Sopron,Hungary,city,118,1687.0,1453.0,131623.0,2074.0,-18.6,-24.4,-12.6,no,47.685,16.59,city
+District of Agios Nikolaos,Greece,district,50,2807.0,2615.0,407127.0,3443.0,-18.5,-32.7,0.4,no,35.19,25.716,manual
+Incekum,Turkey,city,110,1760.0,1832.0,184067.0,2158.0,-18.4,-23.7,-14.0,no,36.644,31.735,city
+Orihuela,Spain,city,296,2682.0,2549.0,303216.0,3282.0,-18.3,-21.5,-15.1,yes,38.085,-0.944,city
+Guardamar del Segura,Spain,city,334,2693.0,2795.0,271750.0,3282.0,-18.0,-20.1,-14.7,no,38.09,-0.656,city
+Kallithea,Greece,city,116,2832.0,2341.0,304340.0,3443.0,-17.8,-22.3,-11.1,no,37.95,23.7,city
+Uello,Hungary,city,64,1706.0,1417.0,152991.0,2074.0,-17.7,-22.3,-11.1,no,47.388,19.355,city
+Kaunas,Lithuania,city,288,2124.0,1775.0,141246.0,2578.0,-17.6,-20.9,-15.2,yes,54.902,23.909,city
+Central Macedonia,Greece,city,488,2842.0,2314.0,489118.0,3443.0,-17.5,-20.4,-12.7,no,,,none
+Municipality of Thessaloniki,Greece,district,430,2849.0,2864.0,254450.0,3443.0,-17.3,-19.6,-13.9,no,40.641,22.935,city
+Cabo Roig,Spain,city,55,2719.0,2664.0,317181.0,3282.0,-17.2,-26.2,-7.7,no,38.085,-0.944,nearby
+Los Alcazares,Spain,city,106,2727.0,3010.0,339444.0,3282.0,-16.9,-19.8,-13.4,no,37.744,-0.85,city
+Mediterranean Region,Turkey,region,68,1793.0,1951.0,155132.0,2158.0,-16.9,-23.1,-2.0,no,,,none
+San Miguel de Salinas,Spain,city,147,2732.0,2925.0,295044.0,3282.0,-16.8,-21.8,-9.5,no,37.98,-0.789,city
+Papiarnianski sielski Saviet,Belarus,district,51,831.0,703.0,90000.0,994.0,-16.3,-26.7,0.4,no,53.9,27.567,area
+Gyoemro,Hungary,city,100,1741.0,1532.0,155272.0,2074.0,-16.0,-20.3,-10.4,no,47.427,19.401,city
+okres Brno-mesto,Czech Republic,district,71,3647.0,4475.0,156844.0,4337.0,-15.9,-20.1,-12.2,no,49.195,16.608,manual
+Gyori jaras,Hungary,district,273,1750.0,1675.0,128328.0,2074.0,-15.6,-18.1,-12.8,no,47.683,17.635,city
+Vac,Hungary,city,96,1754.0,1796.0,153758.0,2074.0,-15.4,-21.5,-8.8,no,47.776,19.136,city
+Okurcalar,Turkey,city,53,1828.0,2001.0,153257.0,2158.0,-15.3,-22.3,-8.3,no,36.649,31.704,city
+Hrodna,Belarus,city,343,843.0,778.0,48700.0,994.0,-15.2,-18.8,-12.2,no,53.676,23.829,city
+Konakli,Turkey,city,85,1833.0,1884.0,217386.0,2158.0,-15.0,-21.6,-6.5,no,38.113,27.996,city
+Alicante,Spain,city,280,2798.0,2711.0,327165.0,3282.0,-14.8,-18.1,-11.0,no,38.345,-0.481,city
+Elx Elche,Spain,city,81,2807.0,2878.0,336203.0,3282.0,-14.5,-18.8,-8.3,no,38.267,-0.698,manual
+Los Balcones,Spain,city,261,2837.0,2814.0,275509.0,3282.0,-13.6,-18.2,-10.2,no,37.979,-0.682,nearby
+San Javier,Spain,city,127,2857.0,2877.0,284230.0,3282.0,-13.0,-17.8,-7.4,no,37.806,-0.837,city
+Bar Municipality,Montenegro,district,61,2396.0,1667.0,538029.0,2750.0,-12.9,-19.3,-3.5,no,42.094,19.098,city
+Petrovac,Montenegro,city,168,2400.0,2364.0,178984.0,2750.0,-12.7,-16.4,-9.0,no,42.094,19.098,nearby
+Beylikduezue,Turkey,city,129,1883.0,1924.0,292384.0,2158.0,-12.7,-20.1,-6.4,no,40.982,28.64,city
+Demirtas,Turkey,city,83,1886.0,2069.0,133232.0,2158.0,-12.6,-17.3,-8.7,no,36.426,32.193,city
+Pushkinskiy rayon,Russia,district,65,2115.0,2939.0,110049.0,2417.0,-12.5,-21.0,-4.5,no,,,none
+Salihorsk,Belarus,city,58,869.0,725.0,36800.0,994.0,-12.5,-15.0,-9.8,no,52.79,27.54,manual
+Turkey,Turkey,city,69,1891.0,2002.0,177990.0,2158.0,-12.4,-21.4,-5.0,no,,,none
+Abu Dhabi,UAE,city,56,4289.0,4827.0,385029.0,4872.0,-12.0,-19.7,-5.4,no,24.451,54.397,city
+Montenegro,Montenegro,city,1872,2424.0,2234.0,282601.0,2750.0,-11.9,-13.7,-9.7,no,,,none
+Veszpremi jaras,Hungary,district,61,1826.0,1731.0,136594.0,2074.0,-11.9,-17.6,-5.6,no,47.093,17.911,city
+Erd,Hungary,city,370,1832.0,1557.0,171326.0,2074.0,-11.7,-14.8,-8.5,no,47.395,18.914,city
+Urbanizacion Dona Pepa,Spain,city,80,2898.0,3338.0,380370.0,3282.0,-11.7,-19.1,-4.3,no,38.088,-0.725,nearby
+Fot,Hungary,city,91,1839.0,1633.0,176163.0,2074.0,-11.3,-17.0,-7.2,no,47.618,19.189,city
+Heviz,Hungary,city,123,1851.0,1668.0,197342.0,2074.0,-10.8,-15.5,-2.8,no,46.79,17.184,city
+West,Portugal,city,51,5102.0,4584.0,676219.0,5709.0,-10.6,-16.3,3.0,no,,,none
+La Zenia,Spain,city,139,2943.0,3257.0,302166.0,3282.0,-10.3,-16.8,-7.7,no,38.085,-0.944,nearby
+Szekesfehervari jaras,Hungary,district,226,1862.0,1751.0,140846.0,2074.0,-10.2,-14.2,-6.4,no,47.19,18.41,city
+Szigetszentmiklos,Hungary,city,204,1864.0,1775.0,157554.0,2074.0,-10.1,-14.6,-4.4,no,47.344,19.043,city
+Santa Pola,Spain,city,180,2959.0,2833.0,290690.0,3282.0,-9.9,-12.4,-7.5,no,38.192,-0.566,city
+Almoradi,Spain,city,159,2961.0,2866.0,387586.0,3282.0,-9.8,-13.5,-4.5,no,38.109,-0.792,city
+Rojales,Spain,city,292,2975.0,3050.0,403871.0,3282.0,-9.4,-12.0,-6.3,no,38.088,-0.725,city
+Antalya,Turkey,city,226,1958.0,2050.0,202712.0,2158.0,-9.2,-12.4,-3.0,no,36.908,30.696,city
+Cavernago,Italy,city,53,3881.0,3716.0,655775.0,4270.0,-9.1,-20.1,2.2,no,45.625,9.766,city
+Georgia,Georgia,city,76,1044.0,1200.0,54250.0,1147.0,-8.9,-16.0,-4.1,no,,,none
+Gyal,Hungary,city,56,1892.0,1506.0,212163.0,2074.0,-8.8,-13.8,-1.2,no,47.384,19.221,city
+San Pedro del Pinatar,Spain,city,165,2997.0,3238.0,311493.0,3282.0,-8.7,-12.1,-2.8,no,37.836,-0.791,city
+Pecel,Hungary,city,61,1899.0,1575.0,186032.0,2074.0,-8.4,-15.3,-0.7,no,47.49,19.342,city
+Verbania,Italy,city,111,3916.0,3886.0,1311550.0,4270.0,-8.3,-16.4,1.2,no,45.921,8.552,city
+l Alfas del Pi,Spain,city,302,3014.0,3234.0,456230.0,3282.0,-8.2,-12.0,-5.3,no,38.581,-0.103,city
+Nea Fokea,Greece,city,56,3161.0,2764.0,327887.0,3443.0,-8.2,-20.9,2.5,no,40.656,22.895,nearby
+Pilar de la Horadada,Spain,city,436,3014.0,2971.0,271623.0,3282.0,-8.2,-10.6,-6.2,no,37.866,-0.793,city
+Pusztavacs,Hungary,city,239,1907.0,2006.0,142297.0,2074.0,-8.0,-12.4,-5.6,no,47.186,19.311,nearby
+Kriopigi,Greece,city,76,3185.0,2357.0,297866.0,3443.0,-7.5,-15.5,1.0,no,40.656,22.895,nearby
+Tuerkler,Turkey,city,67,1998.0,2298.0,209207.0,2158.0,-7.4,-17.0,-1.2,no,36.602,31.821,city
+Goedoello,Hungary,city,72,1925.0,1634.0,158648.0,2074.0,-7.2,-11.8,3.2,no,47.597,19.355,city
+Cascais,Portugal,city,54,5316.0,4655.0,1590254.0,5709.0,-6.9,-20.1,5.8,no,38.697,-9.421,city
+Arona,Spain,city,102,3063.0,3170.0,199082.0,3282.0,-6.7,-13.9,-2.2,no,28.1,-16.681,city
+Vecses,Hungary,city,59,1935.0,1551.0,179369.0,2074.0,-6.7,-11.2,0.3,no,47.407,19.286,city
+Smolice,Poland,city,75,3361.0,3460.0,336612.0,3595.0,-6.5,-11.4,0.4,no,51.639,19.417,nearby
+Ciudad de las Comunicaciones,Spain,city,55,3068.0,3231.0,302709.0,3282.0,-6.5,-16.7,3.3,no,37.98,-0.789,nearby
+Dunavarsany,Hungary,city,55,1941.0,1744.0,199616.0,2074.0,-6.4,-16.6,6.9,no,47.279,19.066,city
+Torre Pacheco,Spain,city,103,3093.0,3091.0,282920.0,3282.0,-5.8,-9.3,1.2,no,37.743,-0.954,city
+Toekoel,Hungary,city,71,1957.0,1752.0,185072.0,2074.0,-5.6,-11.4,0.1,no,47.322,18.962,city
+el Poble Nou de Benitatxell Benitachell,Spain,city,165,3104.0,3043.0,560013.0,3282.0,-5.4,-13.4,2.0,no,38.731,0.142,manual
+Alanya,Turkey,city,6078,2046.0,2154.0,207223.0,2158.0,-5.2,-6.8,-4.0,no,36.544,32.0,city
+Athens,Greece,city,736,3264.0,2807.0,293192.0,3443.0,-5.2,-8.3,-2.6,no,37.984,23.728,city
+Keszthely,Hungary,city,77,1970.0,1684.0,171350.0,2074.0,-5.0,-12.3,1.8,no,46.768,17.243,city
+Ciplakli,Turkey,city,787,2056.0,2176.0,208382.0,2158.0,-4.7,-6.9,-0.4,no,36.544,32.0,nearby
+Mahmutlar,Turkey,city,1561,2057.0,2238.0,185321.0,2158.0,-4.7,-6.7,-2.9,no,36.495,32.091,city
+el Baix Segura La Vega Baja del Segura,Spain,city,189,3133.0,3006.0,344556.0,3282.0,-4.6,-10.0,-0.8,no,,,none
+Bijela,Montenegro,city,83,2626.0,2440.0,211951.0,2750.0,-4.5,-12.4,3.9,no,42.453,18.656,city
+Ratisevina-Suscepan-Trebesin,Montenegro,city,71,2629.0,2516.0,211951.0,2750.0,-4.4,-10.8,5.9,no,42.453,18.538,nearby
+Nikiti,Greece,city,193,3292.0,2938.0,300564.0,3443.0,-4.4,-9.0,2.1,no,40.222,23.668,city
+Biatorbagy,Hungary,city,61,1988.0,1757.0,176473.0,2074.0,-4.1,-12.7,7.2,no,47.471,18.819,city
+Brest,Belarus,city,1784,953.0,870.0,51500.0,994.0,-4.1,-5.6,-2.7,no,52.109,23.717,city
+Famagusta,Northern Cyprus,city,64,1744.0,2110.0,171314.0,1817.0,-4.0,-13.7,8.7,no,35.125,33.941,city
+Playa Flamenca I,Spain,city,101,3174.0,3473.0,303253.0,3282.0,-3.3,-7.8,3.7,no,38.085,-0.944,nearby
+Santa Maria Maior,Portugal,city,189,5531.0,5564.0,675448.0,5709.0,-3.1,-7.6,4.7,no,32.648,-16.891,city
+Riga,Latvia,city,929,2943.0,2908.0,338035.0,3035.0,-3.1,-5.2,-0.9,no,56.946,24.106,city
+Ueberetsch-Unterland - Oltradige-Bassa Atesina,Italy,city,53,4148.0,3870.0,451075.0,4270.0,-2.9,-13.3,8.2,no,,,none
+Tbilisi,Georgia,city,1031,1115.0,1133.0,96000.0,1147.0,-2.7,-5.3,-0.9,no,41.691,44.834,city
+poselenie Sosenskoe,Russia,city,6270,2353.0,2749.0,128328.0,2417.0,-2.7,-4.1,-1.6,no,55.565,37.361,area
+Zagreb,Croatia,city,582,3433.0,3190.0,310720.0,3520.0,-2.5,-5.0,-0.4,no,45.814,15.978,city
+Municipality of Pylaia - Chortiatis,Greece,district,190,3359.0,2810.0,474110.0,3443.0,-2.5,-5.9,3.1,no,40.656,22.895,nearby
+Akarca,Turkey,city,217,2111.0,2065.0,209777.0,2158.0,-2.2,-6.5,2.2,no,,,none
+Debreceni jaras,Hungary,district,863,2034.0,1939.0,144669.0,2074.0,-1.9,-3.9,0.3,no,47.532,21.624,city
+Siviri,Greece,city,73,3405.0,2842.0,306028.0,3443.0,-1.1,-8.6,7.9,no,40.656,22.895,nearby
+Almansa,Spain,city,81,3267.0,3079.0,364610.0,3282.0,-0.5,-6.6,6.4,no,38.869,-1.097,city
+Herceg Novi,Montenegro,city,215,2745.0,2676.0,391294.0,2750.0,-0.2,-4.6,6.2,no,42.453,18.538,city
+Tashkent,Uzbekistan,city,955,1298.0,1271.0,72774.0,1299.0,-0.1,-2.7,1.9,no,41.265,69.216,city
+Kommunarka,Russia,city,2373,2415.0,2782.0,127295.0,2417.0,-0.1,-1.8,1.1,no,55.569,37.49,city
+Helsinki sub-region,Finland,region,75,4230.0,4701.0,289123.0,4230.0,0.0,-7.7,6.6,no,,,none
+Adlia,Georgia,city,80,1148.0,1314.0,58122.0,1147.0,0.1,-8.0,7.6,no,43.033,40.87,nearby
+Dubai,UAE,city,2240,4888.0,5476.0,531775.0,4872.0,0.3,-2.0,3.7,no,25.077,55.309,city
+Mirzo Ulugbek district,Uzbekistan,district,331,1303.0,1341.0,91200.0,1299.0,0.3,-2.0,2.8,no,41.338,69.334,manual
+Warsaw,Poland,city,882,3615.0,3738.0,274316.0,3595.0,0.6,-2.1,2.8,no,52.23,21.012,city
+Donji Orahovac,Montenegro,city,51,2778.0,3011.0,378899.0,2750.0,1.0,-8.8,11.6,no,42.454,18.768,nearby
+Sanremo,Italy,city,106,4319.0,4155.0,530085.0,4270.0,1.1,-6.6,8.3,no,43.817,7.777,city
+Paliouri,Greece,city,61,3482.0,2732.0,349747.0,3443.0,1.1,-13.0,12.2,no,40.656,22.895,nearby
+Mil Palmeras,Spain,city,143,3326.0,3111.0,315100.0,3282.0,1.3,-3.4,9.4,no,38.085,-0.944,nearby
+Kalodziscanski sielski Saviet,Belarus,district,64,1009.0,1264.0,78130.0,994.0,1.6,-9.3,16.3,no,53.9,27.567,area
+Gardony,Hungary,city,128,2112.0,2354.0,153120.0,2074.0,1.8,-3.1,7.9,no,47.209,18.636,city
+Yaylali,Turkey,city,408,2198.0,2365.0,206516.0,2158.0,1.9,-1.6,5.6,no,36.514,32.106,city
+Greece,Greece,city,789,3512.0,2964.0,543464.0,3443.0,2.0,-0.4,4.3,no,,,none
+Batumi,Georgia,city,1582,1173.0,1391.0,59435.0,1147.0,2.3,0.1,4.9,no,41.641,41.631,city
+Agios Nikolaos,Greece,city,80,3524.0,2657.0,381480.0,3443.0,2.3,-8.8,14.6,no,35.191,25.715,city
+Balatonlelle,Hungary,city,56,2136.0,1883.0,160218.0,2074.0,3.0,-9.2,14.9,no,46.783,17.695,city
+Dunaharaszti,Hungary,city,62,2139.0,1954.0,208676.0,2074.0,3.1,-3.8,10.4,no,47.354,19.098,city
+Sochi,Russia,city,461,2491.0,2559.0,146710.0,2417.0,3.1,-1.1,6.8,no,43.597,39.725,city
+Kargicak,Turkey,city,538,2227.0,2335.0,236459.0,2158.0,3.2,-1.2,6.3,no,36.544,32.0,nearby
+Palaio Faliro,Greece,city,61,3570.0,3205.0,311493.0,3443.0,3.7,-5.5,12.6,no,37.928,23.701,city
+Velje Duboko,Montenegro,city,82,2856.0,2943.0,266145.0,2750.0,3.8,-5.6,11.9,no,42.822,19.517,nearby
+Kehidakustany,Hungary,city,97,2154.0,2958.0,201365.0,2074.0,3.9,-6.0,12.8,no,46.945,17.079,nearby
+Pushkin,Russia,city,73,2523.0,2968.0,109789.0,2417.0,4.4,2.4,6.5,no,59.714,30.396,city
+el Campello,Spain,city,61,3438.0,3112.0,751796.0,3282.0,4.7,-1.9,15.7,no,38.429,-0.398,city
+Jurmala,Latvia,city,620,3180.0,3075.0,408261.0,3035.0,4.8,2.4,7.0,no,56.968,23.77,city
+Patong,Thailand,city,54,2935.0,3167.0,196412.0,2793.0,5.1,-3.6,19.2,no,7.896,98.297,city
+Sustas,Montenegro,city,53,2907.0,2877.0,254341.0,2750.0,5.7,-7.4,19.9,no,42.094,19.098,nearby
+Lyubertsy,Russia,city,304,2562.0,2968.0,149138.0,2417.0,6.0,3.7,7.9,no,55.677,37.893,city
+Manilva,Spain,city,51,3490.0,3856.0,358686.0,3282.0,6.3,-4.2,14.5,no,36.376,-5.25,city
+Goed,Hungary,city,80,2207.0,2010.0,225281.0,2074.0,6.4,1.7,15.2,no,47.683,19.134,city
+Becici,Montenegro,city,610,2928.0,2950.0,200158.0,2750.0,6.5,3.5,8.6,no,42.287,18.839,nearby
+Phuket,Thailand,city,1089,2977.0,3172.0,187000.0,2793.0,6.6,2.9,8.9,no,7.891,98.398,city
+Costa del Maresme,Spain,city,67,3502.0,2654.0,981177.0,3282.0,6.7,-3.2,15.8,no,41.688,1.945,nearby
+Denia,Spain,city,60,3512.0,3728.0,455423.0,3282.0,7.0,2.6,12.3,no,38.841,0.106,city
+Karakocali,Turkey,city,1362,2308.0,2416.0,219815.0,2158.0,7.0,5.4,8.4,no,36.544,32.0,nearby
+Zelenika-Kuti,Montenegro,city,165,2948.0,2933.0,326078.0,2750.0,7.2,1.2,15.7,no,42.453,18.538,nearby
+Cartagena,Spain,city,84,3530.0,3629.0,457661.0,3282.0,7.5,-3.0,20.0,no,37.602,-0.984,city
+Risan,Montenegro,city,55,2958.0,2604.0,325535.0,2750.0,7.6,0.6,17.8,no,42.515,18.696,city
+Las Escalericas,Spain,city,98,3544.0,3746.0,466884.0,3282.0,8.0,-2.1,15.0,no,37.98,-0.789,nearby
+Finestrat,Spain,city,465,3544.0,3580.0,631240.0,3282.0,8.0,5.0,12.0,no,38.567,-0.212,city
+Leninsky District,Russia,district,427,2611.0,3041.0,154181.0,2417.0,8.0,6.1,9.1,no,55.55,37.72,manual
+Desenzano del Garda,Italy,city,150,4621.0,4565.0,713156.0,4270.0,8.2,-0.1,16.6,no,45.471,10.536,city
+Yesilkoey,Turkey,city,135,2336.0,2569.0,185865.0,2158.0,8.3,0.1,13.9,no,37.992,30.997,city
+Velence,Hungary,city,63,2247.0,2110.0,216726.0,2074.0,8.3,-1.8,16.4,no,47.239,18.655,city
+Dehesa de Campoamor,Spain,city,348,3566.0,3638.0,689184.0,3282.0,8.6,3.4,13.4,no,38.085,-0.944,nearby
+South-Western Administrative Okrug,Russia,district,242,2640.0,2839.0,175079.0,2417.0,9.2,7.3,11.1,no,55.66,37.55,manual
+Miraverde,Spain,city,74,3589.0,3531.0,242928.0,3282.0,9.3,0.8,17.8,no,28.123,-16.726,nearby
+Veresegyhaz,Hungary,city,143,2272.0,2155.0,244957.0,2074.0,9.6,4.6,13.5,no,47.646,19.295,city
+Pefkochori,Greece,city,137,3822.0,3261.0,469972.0,3443.0,11.0,3.5,19.7,no,39.988,23.612,city
+Budva,Montenegro,city,984,3060.0,3057.0,255428.0,2750.0,11.3,8.7,13.9,no,42.287,18.839,city
+Provincia de Alacant/Alicante,Spain,city,122,3659.0,3469.0,451890.0,3282.0,11.5,7.6,17.6,no,,,none
+Morinj,Montenegro,city,59,3071.0,2843.0,273000.0,2750.0,11.6,5.7,19.2,no,42.421,18.768,nearby
+Saint Petersburg,Russia,city,527,2705.0,2562.0,188640.0,2417.0,11.9,8.7,15.9,no,59.939,30.314,city
+Ban Kata,Thailand,city,84,3129.0,3430.0,192847.0,2793.0,12.0,6.2,18.5,no,7.821,98.307,city
+Budaoers,Hungary,city,100,2325.0,1993.0,252086.0,2074.0,12.1,3.4,19.9,no,47.462,18.958,city
+Vilnius,Lithuania,city,478,2895.0,2610.0,194560.0,2578.0,12.3,8.8,14.5,no,54.689,25.28,city
+la Vila Joiosa Villajoyosa,Spain,city,221,3694.0,3790.0,418467.0,3282.0,12.5,7.9,15.1,no,38.507,-0.233,manual
+Novodrozhzhino,Russia,city,50,2727.0,3028.0,189676.0,2417.0,12.8,11.3,14.4,no,,,none
+Estepona,Spain,city,321,3704.0,3944.0,433684.0,3282.0,12.9,7.6,18.7,no,36.428,-5.146,city
+Macedonia - Thrace,Greece,city,287,3912.0,3227.0,543464.0,3443.0,13.6,6.8,19.2,no,,,none
+Budakeszi,Hungary,city,54,2362.0,2042.0,227847.0,2074.0,13.9,4.7,30.9,no,47.511,18.927,city
+Castell-Platja d Aro,Spain,city,76,3743.0,3111.0,1110456.0,3282.0,14.0,2.4,26.1,no,41.818,3.067,city
+Przno,Montenegro,city,76,3145.0,3277.0,246236.0,2750.0,14.3,8.5,20.7,no,42.287,18.839,nearby
+Cserszegtomaj,Hungary,city,61,2410.0,2262.0,296383.0,2074.0,16.2,3.6,34.4,no,46.802,17.221,city
+Peloponnese,Greece,city,284,4003.0,3136.0,673895.0,3443.0,16.3,10.8,22.3,no,,,none
+Prague,Czech Republic,city,698,5056.0,5758.0,279351.0,4337.0,16.6,14.8,18.6,no,50.088,14.421,city
+Szentendre,Hungary,city,138,2420.0,2095.0,265125.0,2074.0,16.7,10.2,22.0,no,47.669,19.076,city
+Costa Brava,Spain,city,343,3832.0,3241.0,673254.0,3282.0,16.7,9.3,24.3,no,41.688,1.945,nearby
+Dunakeszi,Hungary,city,111,2421.0,2154.0,223855.0,2074.0,16.7,10.8,22.6,no,47.636,19.139,city
+Municipality of Athens,Greece,district,718,4019.0,3397.0,630418.0,3443.0,16.7,13.5,20.3,no,37.984,23.728,city
+Gyenesdias,Hungary,city,75,2428.0,2166.0,304271.0,2074.0,17.1,6.1,28.6,no,46.771,17.287,city
+Odintsovo,Russia,city,79,2836.0,3333.0,151767.0,2417.0,17.3,13.4,21.2,no,55.67,37.277,city
+Region of Crete,Greece,region,423,4041.0,3344.0,652157.0,3443.0,17.4,11.8,23.8,no,,,none
+Polychrono,Greece,city,94,4046.0,3571.0,545267.0,3443.0,17.5,9.6,26.3,no,40.656,22.895,nearby
+Dobrota,Montenegro,city,276,3258.0,3189.0,285972.0,2750.0,18.4,13.5,21.3,no,42.454,18.768,city
+Veshki,Russia,city,478,2864.0,3231.0,169050.0,2417.0,18.5,17.1,19.2,no,,,none
+Bordighera,Italy,city,52,5088.0,5510.0,672170.0,4270.0,19.2,4.0,33.6,no,43.781,7.665,city
+Municipality of Piraeus,Greece,district,86,4137.0,3764.0,427825.0,3443.0,20.1,6.6,36.8,no,37.942,23.646,city
+Kalodishchy,Belarus,city,73,1194.0,987.0,190000.0,994.0,20.1,10.9,31.9,no,53.944,27.782,fuzzy
+Yalci,Turkey,city,110,2594.0,2510.0,241732.0,2158.0,20.3,12.1,25.1,no,36.544,32.0,nearby
+Kotor,Montenegro,city,173,3311.0,3106.0,391294.0,2750.0,20.4,14.9,30.2,no,42.421,18.768,city
+Calp,Spain,city,263,3973.0,3730.0,597810.0,3282.0,21.0,16.7,24.7,no,38.645,0.044,city
+Municipality of Corfu,Greece,district,50,4184.0,3849.0,694708.0,3443.0,21.5,7.8,31.5,no,39.624,19.92,city
+Siofok,Hungary,city,336,2522.0,2397.0,198902.0,2074.0,21.6,17.4,26.9,no,46.904,18.058,city
+Budapest,Hungary,city,6325,2531.0,2351.0,172143.0,2074.0,22.1,20.7,23.3,no,47.498,19.04,city
+Benidorm,Spain,city,337,4055.0,3715.0,486482.0,3282.0,23.6,19.7,28.0,no,38.538,-0.131,city
+Lisbon,Portugal,city,209,7105.0,7172.0,850840.0,5709.0,24.5,20.4,29.8,no,38.725,-9.15,city
+Krasici,Montenegro,city,125,3438.0,2880.0,494856.0,2750.0,25.0,18.3,31.1,no,42.436,18.694,nearby
+Alas,Greece,city,66,4321.0,3702.0,413033.0,3443.0,25.5,18.0,36.6,no,37.981,23.741,nearby
+Moniga del Garda,Italy,city,84,5376.0,5077.0,1666761.0,4270.0,25.9,12.5,34.1,no,45.527,10.537,city
+Spain,Spain,city,729,4138.0,3661.0,634766.0,3282.0,26.1,22.7,29.6,no,,,none
+Benalmadena,Spain,city,58,4142.0,4601.0,511022.0,3282.0,26.2,17.0,39.5,no,36.596,-4.573,city
+Palanga,Lithuania,city,87,3273.0,3163.0,161952.0,2578.0,26.9,18.6,34.7,no,55.918,21.069,city
+Altea,Spain,city,99,4177.0,3726.0,1413007.0,3282.0,27.3,16.7,38.4,no,38.599,-0.052,city
+Rafailovici,Montenegro,city,131,3510.0,3763.0,290128.0,2750.0,27.6,19.7,33.1,no,42.287,18.839,nearby
+Koroeshegy,Hungary,city,65,2661.0,2446.0,266630.0,2074.0,28.3,21.0,38.7,no,46.904,18.058,nearby
+Grad Split,Croatia,city,58,4525.0,4687.0,489118.0,3520.0,28.5,14.6,40.8,no,43.508,16.528,area
+Sveti Stefan,Montenegro,city,55,3559.0,3579.0,358686.0,2750.0,29.4,17.7,47.9,no,42.287,18.839,nearby
+Prcanj,Montenegro,city,161,3561.0,3153.0,651070.0,2750.0,29.5,21.3,42.2,no,42.458,18.742,city
+Benissa,Spain,city,54,4267.0,4531.0,1141456.0,3282.0,30.0,16.4,44.7,no,38.715,0.048,city
+Novopodrezkovo,Russia,city,177,3146.0,3519.0,169521.0,2417.0,30.1,27.4,32.3,no,55.94,37.344,city
+Mijas,Spain,city,133,4275.0,4282.0,516291.0,3282.0,30.2,22.9,36.4,no,36.596,-4.637,city
+El Pinar de Campoverde,Spain,city,58,4291.0,4153.0,619006.0,3282.0,30.7,19.9,45.7,no,37.866,-0.793,nearby
+Moscow,Russia,city,1405,3182.0,3176.0,178520.0,2417.0,31.6,28.6,34.0,no,55.752,37.618,city
+Zamardi,Hungary,city,55,2743.0,2848.0,242390.0,2074.0,32.2,18.2,42.8,no,46.885,17.954,city
+Kolašin Municipality,Montenegro,district,270,3650.0,3337.0,381912.0,2750.0,32.7,26.5,44.8,no,42.822,19.517,city
+Minsk,Belarus,city,3425,1319.0,1302.0,73789.0,994.0,32.8,29.9,35.0,no,53.9,27.567,city
+Chaniotis,Greece,city,122,4581.0,3733.0,596724.0,3443.0,33.0,30.4,42.7,no,40.656,22.895,nearby
+Helechosa de los Montes,Spain,city,201,4407.0,4191.0,733677.0,3282.0,34.3,26.1,42.2,no,39.339,-6.129,nearby
+South Aegean,Greece,city,68,4729.0,3871.0,733676.0,3443.0,37.3,20.7,58.2,no,,,none
+Kopisca,Belarus,city,95,1366.0,1457.0,90000.0,994.0,37.5,32.3,42.5,no,53.95,27.69,manual
+Konyaalti,Turkey,city,57,2997.0,2963.0,267759.0,2158.0,38.9,24.9,54.0,no,36.866,30.63,city
+Misericordia,Portugal,city,56,7970.0,7779.0,736150.0,5709.0,39.6,30.8,45.9,no,38.711,-9.146,manual
+Tivat,Montenegro,city,472,3873.0,3813.0,395934.0,2750.0,40.8,36.1,46.2,no,42.436,18.694,city
+Borovlyany,Belarus,city,80,1404.0,1363.0,121240.0,994.0,41.3,31.7,49.5,no,54.002,27.675,city
+Girne (Kyrenia) District,Northern Cyprus,district,50,2611.0,2784.0,231576.0,1817.0,43.7,34.8,54.7,no,35.336,33.317,city
+Malaga,Spain,city,69,4904.0,5254.0,542377.0,3282.0,49.4,39.2,65.9,no,36.72,-4.42,city
+Balatonfuered,Hungary,city,94,3118.0,2837.0,300450.0,2074.0,50.3,37.5,61.2,no,46.962,17.872,city
+Benahavis,Spain,city,110,4997.0,4672.0,1762850.0,3282.0,52.2,43.6,71.0,no,36.524,-5.046,city
+Tatlisu,Northern Cyprus,city,58,2785.0,3033.0,241629.0,1817.0,53.3,41.4,63.6,no,35.125,33.941,nearby
+Municipality of Kassandra,Greece,district,74,5458.0,4661.0,706503.0,3443.0,58.5,45.2,74.8,no,40.656,22.895,nearby
+Marmara Region,Turkey,region,1398,3510.0,3573.0,456548.0,2158.0,62.7,57.8,66.4,no,,,none
+Fuengirola,Spain,city,139,5339.0,5133.0,677253.0,3282.0,62.7,55.9,73.8,no,36.54,-4.625,city
+Municipality of Vari - Voula - Vouliagmeni,Greece,district,59,5617.0,4835.0,793458.0,3443.0,63.1,48.6,81.0,no,37.981,23.741,nearby
+Istanbul,Turkey,city,755,3603.0,3567.0,501169.0,2158.0,67.0,61.6,74.4,no,41.014,28.95,city
+Barcelona,Spain,city,183,5709.0,5604.0,762914.0,3282.0,73.9,65.2,80.3,no,41.389,2.159,city
+North-Western Administrative Okrug,Russia,district,115,4220.0,4395.0,277712.0,2417.0,74.6,70.3,77.9,no,55.83,37.43,manual
+Budva Municipality,Montenegro,district,133,4909.0,4476.0,646722.0,2750.0,78.5,66.2,86.7,no,42.287,18.839,city
+Marbella,Spain,city,178,5897.0,5806.0,1736368.0,3282.0,79.7,71.2,90.2,no,36.515,-4.886,city
+Area metropolitana de Madrid y Corredor del Henares,Spain,city,50,6157.0,5864.0,638027.0,3282.0,87.6,76.7,102.5,no,,,none
+Bahcelievler Mahallesi,Turkey,district,786,4113.0,3689.0,543464.0,2158.0,90.7,85.1,97.4,no,39.905,44.002,city
+Boreti,Montenegro,city,92,5329.0,5433.0,885846.0,2750.0,93.8,78.5,112.6,no,42.287,18.839,nearby
+Central Federal District,Russia,region,228,4788.0,4731.0,330836.0,2417.0,98.1,90.5,106.9,no,,,none
+Radovici,Montenegro,city,83,5802.0,6653.0,626614.0,2750.0,111.0,89.8,127.1,no,42.436,18.694,nearby
+Ueskuedar,Turkey,city,57,4784.0,4516.0,874977.0,2158.0,121.7,103.1,144.4,no,41.023,29.014,city
+Konkovo District,Russia,district,155,6059.0,6464.0,497159.0,2417.0,150.6,145.4,154.3,no,55.63,37.52,manual
+Bodrum,Turkey,city,69,5584.0,5532.0,1032582.0,2158.0,158.8,133.9,173.1,no,37.038,27.429,city
+North-Eastern Administrative Okrug,Russia,district,56,6603.0,7340.0,492131.0,2417.0,173.1,164.9,178.1,no,55.86,37.63,manual
+Dagbelen,Turkey,city,70,6503.0,7026.0,1682648.0,2158.0,201.4,181.5,227.4,no,37.038,27.429,nearby
+Northern Administrative Okrug,Russia,district,181,7378.0,8163.0,557609.0,2417.0,205.2,199.7,209.6,no,55.84,37.52,manual

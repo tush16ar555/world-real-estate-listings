@@ -1,0 +1,14 @@
+/* stand-ins for the design tokens the claude.ai dashboard runtime provides */
+:root{--color-bg:#ffffff;--color-panel:#faf9f5;--color-fg:#141413;--color-fg-muted:#6b6a65;--color-border-line:#e5e3da;--color-warn:#c9a227;--color-ok:#2f7d4f;
+--cds-chart-grid:#eceae3;--cds-chart-axis:#b0aea5;--cds-chart-reference:#999;--cds-text-secondary:#6b6a65;--cds-surface-popover:#ffffff;--cds-border:var(--color-border-line);--cds-shadow-popover:0 4px 14px rgba(0,0,0,.14);
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:20px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:16px;--cds-radius:8px;
+--cds-font-size-title:28px;--cds-font-size-heading:17px;--cds-font-size-body:14px;--cds-font-size-caption:12.5px;--cds-font-weight-medium:500;
+--font-anthropic-serif:Georgia,"Times New Roman",serif;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--color-bg:#262624;--color-panel:#1f1e1d;--color-fg:#f0eee6;--color-fg-muted:#a8a69e;--color-border-line:#3d3d3a;--color-ok:#5fbf86;
+--cds-chart-grid:#3a3a37;--cds-chart-axis:#77756e;--cds-chart-reference:#888;--cds-text-secondary:#a8a69e;--cds-surface-popover:#30302e;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.5)}}
+html{background:var(--color-bg)}
+body{margin:0 auto;padding:24px 20px 40px;max-width:1220px;background:var(--color-bg);color:var(--color-fg);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.dash-select{font:inherit;font-size:var(--cds-font-size-body);color:var(--color-fg);background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:5px 8px;min-width:150px}
+#site-foot{border-top:1px solid var(--color-border-line);padding-top:12px}
+#site-foot a{text-decoration:underline}
+@media (max-width:600px){body{padding:16px 12px 32px}.re .grid2{grid-template-columns:1fr}}

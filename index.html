@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World real estate asking prices: interactive dashboard</title>
+<meta name="description" content="Compare asking prices per square metre across 20 countries, adjusted for property mix, with city markets and listings flagged as possible bargains.">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="re">
+  <header id="top">
+    <h1>World real estate asking prices</h1>
+    <p class="lede" id="takeaway">Compared like for like (an 80 m² apartment), asking prices run from <b data-draw="cheap-name" data-source="countries" data-field="country" data-where="adjusted_rank=1">—</b> at <b data-draw="cheap-val" data-source="countries" data-field="adjusted_ppm2" data-where="adjusted_rank=1">—</b> per m² to <b data-draw="dear-name" data-source="countries" data-field="country" data-where="adjusted_rank=20">—</b> at <b data-draw="dear-val" data-source="countries" data-field="adjusted_ppm2" data-where="adjusted_rank=20">—</b> per m², across 20 countries with at least 500 listings each.</p>
+  </header>
+
+  <div class="note" id="caveat"><b>These are asking prices from one listings site (realting.com), not completed sales.</b> Coverage is uneven: Turkey, Hungary and Russia hold close to half the listings, and the site leans toward new builds and investor stock. "Cheap" here means cheap compared with similar property on the same site. The data has no rents or incomes, so it can't prove a market is undervalued.</div>
+
+  <div class="sticky" id="toolbar">
+  <div class="tabs" role="tablist" aria-label="Dashboard sections">
+    <button type="button" role="tab" data-t="overview">Overview</button>
+    <button type="button" role="tab" data-t="markets">City markets</button>
+    <button type="button" role="tab" data-t="bargains">Bargains</button>
+    <button type="button" role="tab" data-t="method">Method</button>
+  </div>
+  <div class="bar" id="filters">
+    <label>Country
+      <select class="dash-select" data-draw="country-select" aria-label="Country" data-source="countries"></select>
+    </label>
+    <label>Property type (listings)
+      <select class="dash-select" id="ptype-select" aria-label="Property type">
+        <option value="">All types</option>
+        <option value="apartment">Apartment</option>
+        <option value="house">House</option>
+        <option value="villa">Villa</option>
+        <option value="townhouse">Townhouse</option>
+        <option value="other">Other</option>
+      </select>
+    </label>
+    <button class="linkbtn" id="reset-btn" type="button">Show all countries</button>
+  </div>
+  </div>
+
+  <section data-tab="overview" id="kpis-all" class="kpis">
+    <div class="card kpi" id="kpi-cheapest" data-embeddable><div class="l">Cheapest market, adjusted</div><div class="v" data-draw="k-cheap" data-source="countries" data-field="adjusted_ppm2" data-where="adjusted_rank=1">—</div><div class="l"><span data-draw="k-cheap-name" data-source="countries" data-field="country" data-where="adjusted_rank=1">—</span>, per m²</div><div class="rankstrip" data-draw="k-cheap-strip" data-source="countries" role="img"></div><span class="badge" data-draw="k-cheap-badge" data-source="countries" data-field="adjustment_pct" data-where="adjusted_rank=1">—</span></div>
+    <div class="card kpi" id="kpi-dearest" data-embeddable><div class="l">Most expensive market, adjusted</div><div class="v" data-draw="k-dear" data-source="countries" data-field="adjusted_ppm2" data-where="adjusted_rank=20">—</div><div class="l"><span data-draw="k-dear-name" data-source="countries" data-field="country" data-where="adjusted_rank=20">—</span>, per m²</div><div class="rankstrip" data-draw="k-dear-strip" data-source="countries" role="img"></div><span class="badge" data-draw="k-dear-badge" data-source="countries" data-field="adjustment_pct" data-where="adjusted_rank=20">—</span></div>
+    <div class="card kpi" id="kpi-listings" data-embeddable><div class="l">Listings compared</div><div class="v" data-draw="k-listings" data-source="totals" data-field="listings" data-row="0">—</div><div class="l">after cleaning, in 20 countries</div></div>
+    <div class="card kpi" id="kpi-bargains" data-embeddable><div class="l">Listings flagged as possible bargains</div><div class="v" data-draw="k-bargains" data-source="totals" data-field="bargains" data-row="0">—</div><div class="l">asking unusually far below the model's estimate for their country</div></div>
+  </section>
+
+  <section data-tab="overview" id="kpis-country" class="kpis" hidden>
+    <div class="card kpi" id="kpi-c-adj" data-embeddable><div class="l">Adjusted price per m²</div><div class="v" data-draw="c-adj" data-source="countries" data-field="adjusted_ppm2">—</div><div class="l">rank <span data-draw="c-rank" data-source="countries" data-field="adjusted_rank">—</span> of 20, 1 is cheapest</div><div class="rankstrip" data-draw="c-strip" data-source="countries" role="img"></div><span class="badge" data-draw="c-badge" data-source="countries" data-field="adjustment_pct">—</span></div>
+    <div class="card kpi" id="kpi-c-raw" data-embeddable><div class="l">Raw median price per m²</div><div class="v" data-draw="c-raw" data-source="countries" data-field="raw_median_ppm2">—</div><div class="l">adjustment <span data-draw="c-adjpct" data-source="countries" data-field="adjustment_pct">—</span></div></div>
+    <div class="card kpi" id="kpi-c-listings" data-embeddable><div class="l">Listings</div><div class="v" data-draw="c-listings" data-source="countries" data-field="listings">—</div><div class="l"><span data-draw="c-apts" data-source="countries" data-field="share_apartments">—</span> apartments, median price <span data-draw="c-median" data-source="countries" data-field="median_price_usd">—</span></div></div>
+    <div class="card kpi" id="kpi-c-bargains" data-embeddable><div class="l">Possible bargains flagged</div><div class="v" data-draw="c-bargains" data-source="countries" data-field="bargains_flagged">—</div><div class="l"><span data-draw="c-share" data-source="countries" data-field="bargain_share_pct">—</span> of listings; model's typical error here <span data-draw="c-err" data-source="countries" data-field="median_abs_pct_error">—</span></div></div>
+  </section>
+
+  <section data-tab="overview" class="card" id="country-profile" data-embeddable hidden>
+    <h2>Country profile: <span data-draw="p-name" data-source="countries" data-field="country">—</span></h2>
+    <div class="profile">
+      <div>
+        <h3>Apartments vs houses</h3>
+        <p class="muted" style="margin:0">Median asking price per m² by type, before adjustment.</p>
+        <div data-draw="p-types" data-source="countries"></div>
+      </div>
+      <div>
+        <h3>Adjusted price and its 95% range</h3>
+        <div class="rangebar" data-draw="p-range" data-source="countries"></div>
+        <p class="muted" style="margin:0"><span data-draw="p-lo" data-source="countries" data-field="ci_low">—</span> to <span data-draw="p-hi" data-source="countries" data-field="ci_high">—</span> per m². The bar runs from the cheapest to the dearest of the 20 countries.</p>
+      </div>
+      <div>
+        <h3>Best-value cities</h3>
+        <p class="muted" style="margin:0 0 4px">Cheapest against this country's level, clear value markets first. Click one to see its flagged listings.</p>
+        <ol class="citylist" data-draw="p-cities" data-source="markets"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section data-tab="overview" class="card" id="country-map-card" data-embeddable>
+    <h2>Adjusted price per m² on the map</h2>
+    <p class="muted" style="margin:0 0 var(--cds-gap-sm)">Asking price for a comparable 80 m² apartment, in five price bands of about four countries each. <span class="sw cheap-bg"></span>Teal bands are the cheapest, <span class="sw dear-bg"></span>orange the dearest, grey the middle. Click or tap a country to focus the whole dashboard on it.</p>
+    <div class="map-legend" data-draw="country-map-legend" data-source="countries"></div>
+    <div class="chart map" data-draw="country-map" data-source="countries country_shapes" role="img" aria-label="Map of the 20 countries shaded by adjusted asking price per square metre"></div>
+  </section>
+
+  <section data-tab="overview" class="card" id="country-compare" data-embeddable>
+    <h2>Price per m² by country, adjusted for property mix</h2>
+    <div class="legend"><span><span class="sw cheap-bg"></span>Adjusted, below the middle country</span><span><span class="sw dear-bg"></span>Adjusted, above it</span><span><span class="dot"></span>Raw median of all listings</span><span><span class="eb-key"></span>95% range of the adjusted price</span></div>
+    <div class="chart" data-draw="country-chart" data-source="countries" role="img" aria-label="Horizontal bars of adjusted asking price per square metre for 20 countries, with dots for raw medians"></div>
+    <p class="muted">Click a bar to focus on a country. Whiskers show the 95% range of each adjusted price: where two ranges overlap, the gap between those countries may not be real. The adjustment removes differences in property type, size, age and rooms, so Greece (mostly older houses) moves up and Czech Republic and UAE (mostly small new flats) move down.</p>
+  </section>
+
+  <section data-tab="overview" class="card" id="countries-table-card" data-embeddable>
+    <h2>All 20 countries</h2>
+    <div class="tw">
+      <table data-source="countries" data-row-key="country">
+        <thead><tr><th class="n" data-field="adjusted_rank">Rank</th><th data-field="country">Country</th><th class="n" data-field="listings">Listings</th><th class="n" data-field="raw_median_ppm2">Raw $/m²</th><th class="n" data-field="adjusted_ppm2">Adjusted $/m²</th><th class="n" data-field="adjustment_pct">Adjustment</th><th class="n" data-field="share_apartments">Apartments</th><th class="n" data-field="median_abs_pct_error">Model error</th><th class="n" data-field="bargain_share_pct">Flagged</th></tr></thead>
+        <tbody data-draw="country-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section data-tab="markets" class="card" id="city-map-card" data-embeddable>
+    <h2>City and regional markets on the map</h2>
+    <p class="muted" style="margin:0 0 var(--cds-gap-sm)">Each bubble is a market with at least 50 listings, sized by listings. <span class="sw cheap-bg"></span>cheaper than its country, <span class="sw dear-bg"></span>dearer; stronger colour means a bigger gap. A dark ring marks a clear value market. Click a bubble to see its flagged listings (on a phone, tap once for details and again to open). Scroll or pinch to zoom, drag to pan.</p>
+    <div class="chart map" data-draw="city-map" data-source="markets country_shapes" role="img" aria-label="Map of city markets as bubbles sized by listings and coloured by discount or premium against their country"></div>
+    <details class="unplaced"><summary>Markets not on the map</summary><p>Regions and a few places whose names couldn't be matched to coordinates: <span data-draw="unplaced" data-source="markets">—</span></p></details>
+  </section>
+
+  <section data-tab="markets" class="card" id="value-markets" data-embeddable>
+    <h2>Cheapest cities compared with their own country</h2>
+    <p class="muted" style="margin:0 0 var(--cds-gap-sm)" id="vm-scope"><span id="vm-scope-all">Markets with 200+ listings, all countries.</span><span id="vm-scope-one" hidden>All markets with 50+ listings in this country.</span> Bars show how far each city's adjusted price per m² sits below or above its country's level. Full-colour bars are clear value markets, cheaper than the country even at the top of their 95% range. Click a bar to see its flagged listings.</p>
+    <div class="chart" data-draw="markets-chart" data-source="markets" role="img" aria-label="Bars of the cities with the largest discount to their country's adjusted price per square metre"></div>
+  </section>
+
+  <section data-tab="markets" class="card" id="markets-table-card" data-embeddable>
+    <h2>City and regional markets</h2>
+    <p class="muted" style="margin:0 0 var(--cds-gap-sm)">Sorted cheapest first against each country's own level. Markets with at least 50 listings. Click a row to see its flagged listings.</p>
+    <div class="tw">
+      <table data-source="markets" data-row-key="city,country">
+        <thead><tr><th data-field="city">Market</th><th data-field="country">Country</th><th class="n" data-field="listings">Listings</th><th class="n" data-field="adjusted_ppm2">Adjusted $/m²</th><th class="n" data-field="country_level_ppm2">Country level $/m²</th><th class="n" data-field="discount_vs_country_pct">vs country</th><th data-field="clear_value_market">Clear value</th><th data-field="market_level">Level</th><th class="n" data-field="median_price_usd">Median price</th></tr></thead>
+        <tbody data-draw="markets-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section data-tab="bargains" class="card" id="bargains" data-embeddable>
+    <h2>Listings flagged as possible bargains</h2>
+    <p class="muted" style="margin:0 0 var(--cds-gap-sm)"><span data-draw="b-count" data-source="bargain_count">—</span> listings in this selection ask far below what the price model expects for their country, city, type, size and age: at least 30% under, and at least two robust standard deviations below the country's typical gap. The first 100 are shown, in the order you choose. Listings more than 65% below were treated as likely data errors and left out. Check each one: a flag is a lead, not a verified deal.</p>
+    <div class="bar" style="margin-bottom:var(--cds-gap-sm)">
+      <label>Search city
+        <input type="search" id="b-search" class="re-input" placeholder="e.g. Mersin" aria-label="Search flagged listings by city">
+      </label>
+      <span class="chip" id="city-chip" hidden>City: <b data-draw="city-chip-name">—</b> <button class="linkbtn" id="city-clear" type="button">Clear city</button></span>
+      <label>Sort by
+        <select class="dash-select" id="b-sort" aria-label="Sort flagged listings">
+          <option value="gap">Largest gap to estimate</option>
+          <option value="price">Lowest asking price</option>
+          <option value="ppm2">Lowest price per m²</option>
+          <option value="area">Largest area</option>
+          <option value="newest">Newest build</option>
+        </select>
+      </label>
+    </div>
+    <div class="tw">
+      <table data-source="bargain_listings" data-row-key="listing_id">
+        <thead><tr><th data-field="city">City</th><th data-field="country">Country</th><th data-field="property_type">Type</th><th class="n" data-field="total_area_m2">Area m²</th><th class="n" data-field="price_usd">Asking</th><th class="n" data-field="predicted_price_usd">Model estimate</th><th class="n" data-field="gap_pct">Gap</th><th class="n" data-field="price_per_m2">$/m²</th><th class="n" data-field="year_built">Built</th><th data-field="url">Listing</th></tr></thead>
+        <tbody data-draw="bargain-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section data-tab="bargains" class="card" id="model-accuracy" data-embeddable>
+    <h2>How far to trust the bargain flags</h2>
+    <p class="muted" style="margin:0 0 var(--cds-gap-sm)">Price model's median error by country. Flags need a gap of at least 30% that is also unusual for the country, but they are still weakest where the typical error is already high.</p>
+    <div class="chart" data-draw="accuracy-chart" data-source="countries" role="img" aria-label="Bars of the price model's median absolute percentage error for each country"></div>
+  </section>
+
+  <section data-tab="method" class="card" id="price-drivers" data-embeddable>
+    <h2>What moves asking price per m²</h2>
+    <p class="muted" style="margin:0 0 var(--cds-gap-sm)">How much more or less each feature asks per m² in the market model, holding country and size fixed. The comparison is an apartment whose build year and room count are not listed.</p>
+    <div class="chart" data-draw="effects-chart" data-source="price_effects" role="img" aria-label="Bars of the percentage effect of property type, build year and rooms on asking price per square metre"></div>
+  </section>
+
+  <section class="card" data-tab="method" id="method-card">
+    <h2>How these numbers were made</h2>
+    <details id="method" open>
+    <summary>Steps and limits</summary>
+    <ul>
+      <li>Source: about 147,500 listings scraped from realting.com, prices in US dollars. Duplicates and near-duplicates, listings with no area, and each country's top and bottom 1% of price per m² were removed, leaving about 126,200. Only countries with at least 500 listings are compared.</li>
+      <li>Adjusted price: a hedonic regression of log price per m² on market, property type, size, build-year band and rooms band. It reports what an 80 m² apartment would ask per m² in each market. It explains about half the variation between listings.</li>
+      <li>City markets: the same model at city, district or region level, for markets with at least 50 listings, compared with their own country's level. A clear value market is cheaper than its country even at the top of its 95% range.</li>
+      <li>Bargain flags: a gradient-boosted model predicts each listing's price from its location, type, size, age and rooms, scored out of fold with listings from the same development kept together. A listing is flagged when it asks at least 30% below its estimate, its gap is at least two robust standard deviations below its country's typical gap, and it has at least two detail fields filled in.</li>
+      <li>Limits: asking prices, not sale prices; one site; uneven coverage; many fields missing (bedrooms 75%, build year 56%). Treat everything here as a comparison of what sellers on this site ask.</li>
+    </ul>
+    </details>
+  </section>
+
+  <footer class="muted" id="site-foot">Built from the <a href="https://github.com/tush16ar555/world-real-estate-listings">world-real-estate-listings</a> repository, which has the cleaned data, the price model and the notebook. Source data: <a href="https://www.kaggle.com/datasets/toriqulstu/worlds-real-estate-data147k">World's Real Estate Data (147k)</a> on Kaggle (CC0), scraped from realting.com.</footer>
+</div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="dash.js"></script>
+<script src="core.js"></script>
+<script src="charts.js"></script>
+<script src="tables.js"></script>
+<script src="maps.js"></script>
+</body>
+</html>

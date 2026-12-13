@@ -1,0 +1,15 @@
+factor,group,level,effect_pct
+property_type_house,Property type,House,-30.2
+property_type_townhouse,Property type,Townhouse,-28.1
+property_type_villa,Property type,Villa,8.5
+property_type_other,Property type,Other type,-24.6
+age_band_pre-1950,Build year,Before 1950,-20.7
+age_band_1950-89,Build year,1950–1989,-34.5
+age_band_1990-2009,Build year,1990–2009,-23.6
+age_band_2010-19,Build year,2010–2019,-0.8
+age_band_2020+,Build year,2020 or later,-0.1
+rooms_band_1,Rooms,1 room,18.2
+rooms_band_2,Rooms,2 rooms,9.6
+rooms_band_3,Rooms,3 rooms,4.9
+rooms_band_4,Rooms,4 rooms,5.9
+rooms_band_5+,Rooms,5+ rooms,10.8
